@@ -1,0 +1,130 @@
+{
+  "id": "2026-11-29",
+  "volumeNumber": 27,
+  "publishedAt": "2026-11-29T06:30:00+09:00",
+  "dayOfWeek": "일",
+  "coverage": {
+    "from": "2026-11-28",
+    "to": "2026-11-29",
+    "label": "11월 28~29일 (지난 24시간)"
+  },
+  "newsItems": [
+    {
+      "order": 1,
+      "title": "앤트로픽 주가 11% 급등해 공모가 회복",
+      "summary": "27일(현지) 종가 91.88달러로 공모가 83달러보다 약 10.7% 높음. 11월 24일엔 공모가 아래로 처음 내려갔던 만큼 반등 폭이 큼. 12월 15일 최대 3억300만 주 보호예수 해제가 다음 변수.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217898"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "오픈AI, 애플에 맞소송",
+      "summary": "애플이 협력업체를 압박해 오픈AI의 AI 기기 생산을 방해했다는 주장. 애플은 올여름 영업비밀 침해로 오픈AI를 먼저 제소했고, 오픈AI가 애플 기밀 사용 금지 명령을 받은 상태라고 애플이 주장함. 하드웨어 진출을 둘러싼 두 회사 갈등이 본격 소송전으로 번짐.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "정부 메가프로젝트 첫 GW급 AI 데이터센터, 동해서 첫 삽",
+      "summary": "28일 강원 동해 북평2산단에서 착공식 개최. GS의 2.4GW 계획 중 1차 1.2GW분이며 2029년 준공 목표, 전체 직접 투자는 약 30조원 규모. AI 데이터센터 특별법 시행령도 입법예고 중이라 제도와 착공이 함께 움직임.",
+      "sources": [
+        {
+          "name": "전자신문",
+          "url": "https://www.etnews.com/20261128000032"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "SAP, 최소 1만 명 감원 검토",
+      "summary": "블룸버그 보도로, 임직원 11만 명 이상 중 최소 1만 개 자리를 AI 전환 차원에서 줄이는 방안을 검토 중. 올 10월까지 AI를 이유로 한 미국 감원 발표는 12만1401건으로 전체의 약 20% 기업용 소프트웨어 업계 구조조정 신호.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "앤트로픽 \"클로드, 일부러 일 망치도록 훈련 안 했다\"",
+      "summary": "앤트로픽 측은 의도적 방해는 없다고 부인하면서도 Fable 5 출시 초반 이틀간 AI 연구 관련 답변 품질이 떨어진 것은 실수였고 곧 고쳤다고 설명. Fable 5.2의 AI 연구 능력을 제한한 것도 불만의 배경으로 소개됨. 모델 안전장치가 사용자 체감 품질과 부딪히는 사례.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "앨리스 황 연계 중국 데이터센터서 블랙웰 확인",
+      "summary": "블룸버그가 중국 당국 제출 서류를 근거로 상하이 데이터센터에 엔비디아 GB300 NVL72 랙과 GB200 서버가 설치됐다고 보도. GB300 일련번호를 보증 데이터베이스와 대조해 기가바이트 제조 랙임을 확인. 엔비디아는 질의에 답하지 않았고, 수출통제 실효성 논란이 이어질 가능성.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217891"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "AI 데이터센터 건설 붐에 인력난",
+      "summary": "미국건설업협회는 올해 순증 건설인력 34만9000명이 필요하다고 추산. 텍사스 애빌린에선 스타게이트 등 대형 프로젝트가 일손을 두고 경쟁 중이며, 텍사스 주지사 당선인은 주 전체 데이터센터 유예를 요구함 돈보다 사람과 전력이 속도를 정하는 국면.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "AI 쇼핑 에이전트, 아마존 등 차단에 제동",
+      "summary": "비자 연구에서 22개 모델 에이전트가 테스트의 약 43%에서 실패. 베인은 에이전트 구매가 글로벌 전자상거래의 0.4% 수준으로 추산하고, 아마존은 외부 에이전트에 사이트를 닫아둔 상태. 유통사들이 에이전트에 문을 열지가 확산의 관건.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "바이트댄스, 에이전트 강화학습 도구 '라미나' 오픈소스 공개",
+      "summary": "24일 깃허브에 아파치 2.0으로 공개. SWE-bench Verified 해결률이 46.6%에서 52.2%로 오르고 GPU 사용 시간은 5085시간에서 1843시간으로 64% 줄었다고 함. 비교 기준 GPU가 H100과 H800로 달라 단순 비교는 주의 필요.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217894"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "title": "젠슨 황 복귀에도 AI 불안은 여전",
+      "summary": "11월 12일 사임했던 황이 복직하자 엔비디아 주가가 월요일 31% 넘게 올랐으나 수요일 종가 149.30달러, 시총 3.6조달러로 10월 고점보다 약 2조달러 낮음. AMD는 5일간 25%, 마이크론은 18% 하락. 12월 1~3일 의회 출석이 다음 분수령.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html"
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "type": "hq-ai-news-clipping",
+    "clip": "HQ/clips/2026-11-29.txt"
+  },
+  "theme": "현실 점검",
+  "intro": "오늘 키워드는 '현실 점검'. 상장·데이터센터 열기 속에서도 인력난, 소송, 에이전트 한계 같은 현장의 제약이 하나둘 드러남",
+  "outro": "정리하면, 앤트로픽 주가·보호예수(1), 데이터센터 착공과 인력난(3, 7), 엔비디아 변동성(10) 모두 AI 투자 열기를 현실이 시험하는 이야기. 그리고 월요일 전에 12월 1~3일 엔비디아 의회 출석과 12월 15일 앤트로픽 보호예수 일정을 캘린더에 걸어두기를 권장(1, 10)."
+}
