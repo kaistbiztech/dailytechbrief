@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-01",
+  "volumeNumber": 29,
+  "publishedAt": "2026-12-01T06:30:00+09:00",
+  "dayOfWeek": "화",
+  "coverage": {
+    "from": "2026-11-30",
+    "to": "2026-12-01",
+    "label": "11월 30일~12월 1일 (지난 24시간)"
+  },
+  "newsItems": [
+    {
+      "order": 1,
+      "title": "앤트로픽, 차세대 모델 사전학습 최소 6주 연기",
+      "summary": "아모데이 CEO가 11월에서 내년 1월로 미루고 기술 인력 100명 이상을 안전·보안 업무로 돌린다고 밝힘. 법으로 60~90일 대기 기간을 의무화하자고 제안했지만 앤트로픽 자신이 약속한 건 14일 시험 적용뿐이라 비판도 나옴.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "오픈AI \"초지능이 인간보다 얼마나 똑똑해질지 한도 둬야\"",
+      "summary": "알트먼·브록먼이 공동 기고문에서 능력 한도를 단계적으로 푸는 공동 기준을 제안하고, 지난 9월 가장 강력한 모델의 학습·평가를 멈췄다고 밝힘. 다만 구체적 한도 수치나 감독 주체는 제시하지 않음.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "엔비디아, 해외 네오클라우드에 위치 추적 도구 의무화",
+      "summary": "10만 개 넘는 데이터센터 GPU에 쓰이는 '플릿 인텔리전스'를 미국 밖 네오클라우드에 필수로 하고, CEO 직속 준법책임자·보안책임자를 새로 둠. 수출통제 위반 우려에 대한 대응으로, 칩 사용처 검증이 공급 조건이 되는 흐름.",
+      "sources": [
+        {
+          "name": "nvidianews.nvidia.com",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "엔비디아 GPU 배분 기준은 '고객 구성·자금력·구축 능력'",
+      "summary": "디 인포메이션 보도로, 네오클라우드에 최종 고객 명단 제출을 요구하고 중국 AI 기업 비중이 51%를 넘지 않도록 지침을 둠. 3년 계약 시 선급금 최소 30%가 일반화돼 자금 조달 능력이 GPU 확보의 조건이 됨.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217945"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "아마존, 'AWS Quick'으로 워드·엑셀·PPT형 AI 도구 공개",
+      "summary": "Quick Docs는 12월, Quick Sheets·Slides는 내년 1월 프리뷰 예정이며, 아마존 직원 15만 명 이상이 매달 쓰는 기술을 기반으로 함. 마이크로소프트·구글 오피스 영역으로 AI 에이전트 경쟁이 번지는 신호.",
+      "sources": [
+        {
+          "name": "aboutamazon.com",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "구글, 검색 기록과 AI 학습 동의 분리",
+      "summary": "7월 발표한 '검색 기록을 켜면 AI 학습에도 쓰임' 정책에서 물러나, 기록은 유지하면서 학습만 거부할 수 있는 설정을 앞으로 몇 달에 걸쳐 전 세계에 적용함. EFF 등의 비판 뒤 나온 결정이며 구글은 이유를 밝히지 않음.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "애플, AP·BBC·CNN 등과 시리 AI 뉴스 콘텐츠 제휴",
+      "summary": "가디언·워싱턴포스트·악시오스·USA투데이도 참여하고, 시리 AI 답변에 출처 링크가 붙음. 한국어를 포함해 6개 언어 베타이며 EU에서는 아직 쓸 수 없음.",
+      "sources": [
+        {
+          "name": "apple.com",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "앤트로픽, 양자내성암호 취약점 발견",
+      "summary": "WSJ이 입수한 논문 초록에 '모듈 격자' 기반 암호의 취약점이 담겼고, 스콧 애런슨은 AI가 특정 격자 문제를 더 효율적으로 푸는 양자 알고리즘을 찾아낸 것이라 설명함. 전문가들은 당장 위협은 아니라고 봄.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217961"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "차이나텔레콤, 화웨이 칩 8192개로 2850억 매개변수 모델 학습",
+      "summary": "'Xing 4.1 Preview'는 엔비디아 칩 대비 학습 효율 93%까지 끌어올렸고, 가중치를 아파치 2.0으로 공개함. 1조 매개변수 모델도 화웨이 칩으로 학습 중이라 엔비디아 없이도 되는지 가늠할 사례.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217921"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "title": "현대차·기아 로봇 플랫폼 '모베드' 양산 1호 인도",
+      "summary": "경주 한국원자력환경공단에 납품돼 자율주행으로 벽면 균열과 유해가스 농도를 점검하며 방사성폐기물 관리에 투입됨. 에이프로와 디버도 도입을 협의 중이라 산업 현장 확산이 시작되는 단계.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217952"
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "type": "hq-ai-news-clipping",
+    "clip": "HQ/clips/2026-12-01.txt"
+  },
+  "theme": "속도 조절",
+  "intro": "오늘 키워드는 '속도 조절'. 앤트로픽·오픈AI가 나란히 개발에 브레이크를 걸자고 하고, 엔비디아도 칩 관리부터 조이기 시작함",
+  "outro": "정리하면, 앤트로픽·오픈AI의 개발 속도 조절 제안(1, 2)과 엔비디아의 칩 관리 강화(3, 4)가 같은 '통제' 흐름이고, 아마존·구글·애플(5, 6, 7)은 서비스 쪽에서 AI 경쟁을 이어감. 그리고 AI 기능을 쓰는 서비스는 내 데이터가 학습에 쓰이는지 설정을 한 번 확인해 보는 것을 권장(6)."
+}
