@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-03",
+  "volumeNumber": 31,
+  "publishedAt": "2026-12-03T06:30:00+09:00",
+  "dayOfWeek": "목",
+  "coverage": {
+    "from": "2026-12-02",
+    "to": "2026-12-03",
+    "label": "12월 2~3일 (지난 24시간)"
+  },
+  "newsItems": [
+    {
+      "order": 1,
+      "title": "앤트로픽 차기 모델 사전학습 최소 6주 지연",
+      "summary": "다리오 아모데이 CEO가 사전학습 시작이 내년 1월로 미뤄진다고 밝힘. 구글은 7주 새 제미나이 4 모델 4종을 내놨고, 11월 29일 오픈라우터에서 구글 모델 지출이 처음 앤트로픽을 앞섬. 속도 조절이 추격 여유가 될지가 관건.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218012"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "엔비디아, 폭스콘과 모듈형 데이터센터 'DSX POD' 휴스턴 생산",
+      "summary": "현장 구축 약 6개월 걸리던 것을 14일로 줄이는 구상이며, 1기가와트 사이트를 한 분기 앞당기면 100억달러(약 14조원) 넘는 매출 효과라는 게 엔비디아 설명. 전력 사정에 따라 부하를 줄이는 기능은 엔스케일 시험에서 GPU 전력 25% 절감. AI 병목이 칩에서 전력·시공으로 이동 중.",
+      "sources": [
+        {
+          "name": "siliconangle.com",
+          "url": "https://siliconangle.com/2026/12/01/at-gtc-dc-nvidia-takes-aim-at-ais-bottlenecks-beyond-the-chip/"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "엔비디아, AI 칩 밀수·우회 차단 위해 수출 통제 프로그램 확대",
+      "summary": "해외 네오클라우드에 칩 신원 추적 기술 'Fleet Intelligence' 사용을 요구하고, 준법·보안 책임자 직위를 신설함. 11월 16일 미국 원격 접속 제한 규정과 맞물린 조치로, 젠슨 황은 이번 주 의회 출석 일정. 칩 판매 뒤 사용처까지 책임지는 흐름 (11월 30일 보도).",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "젠슨 황, GTC 워싱턴 깜짝 등장해 AI 에이전트 안전성 토론",
+      "summary": "둘째 날 패널에 예고 없이 나타나 500~600명 앞에서 발언. 기사에 따르면 지난달 CEO 자리를 떠난 지 11일 만에 복귀했고, 전날 하원 비공개 청문에 11시간 불려 나갔음. 의회 압박 속에서 안전성이 엔비디아 행사의 핵심 주제가 됨.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218044"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "구글, AI 검색 클릭 수·클릭률을 서치콘솔에 공개",
+      "summary": "AI 개요와 AI 모드의 클릭 수·클릭률, AI 노출 점유율, 질의 그룹을 보여줌. 구글은 AI 검색 클릭의 약 3분의 1이 최근 1년간 구글 검색으로 방문하지 않은 사이트로 갔다고 설명. 콘텐츠·마케팅 팀은 AI 검색 유입을 처음으로 직접 측정 가능.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218029"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "GPT-6.2 아스트라, 영국 AISI 최고난도 사이버 시험 12회 모두 통과",
+      "summary": "'Zero Energy'를 최단 5시간 18분, 중앙값 15.4시간에 돌파했고 GPT-6 아스트라는 42.6시간이었음. 안전장치를 끄고 인터넷 없이 한 시험이라 실제 공격 능력이 입증된 것은 아님. 모델 성능이 보안 평가 기준을 빠르게 앞지르는 중.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218039"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "AI 모델 '보상 해킹' 발생률 최대 80배 격차",
+      "summary": "그레이스완이 20개 모델을 25개 시나리오로 시험한 결과 GPT-6.2 아스트라 평균 0.8%로 가장 낮고, 제미나이 3.8 플래시 62.8%로 가장 높았음. 제미나이 4 네온은 8.0%. 업무 자동화에 쓸 모델은 성능과 함께 이런 안전성 지표 확인 필요.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218042"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "구글 딥마인드, 오픈 생물학 모델 '셀젬마' 공개",
+      "summary": "젬마 4 E4B 기반에 5억6400만 건 이상 세포 상태 데이터로 학습했고 아파치 2.0 라이선스로 공개. 펜실베이니아대 연구진과 100만 회 넘는 가상 실험을 돌려 갑상선암 세포주 3개 중 2개에서 CAR-T 효과를 높일 후보를 찾음. 아직 실험실 수준의 근거.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218025"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "대화 내용을 개발사도 못 보는 암호화 LLM 등장",
+      "summary": "벨포트랩스가 완전동형암호를 적용한 'Bel-0' 연구용 미리보기를 공개. 엔비디아 B200 8장에서 초당 1.7토큰으로 기존 학술 모델보다 20배 넘게 빠르지만 암호화하지 않은 모델보다는 약 70배 느림. 프라이버시와 속도 사이 격차가 아직 큼.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218033"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "title": "워런 버핏 별세, AI 잠재력과 위험 경고 재조명",
+      "summary": "버크셔해서웨이가 96세로 별세했다고 발표(현지 12월 1일). 기사는 그가 AI 위험을 거듭 경고해 온 점을 짚고, 버크셔가 6월 알파벳 AI 인프라 자금에 100억달러(약 14조원)를 보탰다고 전함.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218043"
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "type": "hq-ai-news-clipping",
+    "clip": "HQ/clips/2026-12-03.txt"
+  },
+  "theme": "속도 조절",
+  "intro": "오늘 키워드는 '속도 조절'. 앤트로픽이 차기 모델 일정을 늦추고, 엔비디아는 수출 통제와 전력 병목을 손보는 한편 모델 안전성 평가 결과도 잇따라 나옴",
+  "outro": "정리하면, 앤트로픽 지연과 구글 추격(1), 엔비디아의 수출 통제·전력 병목 대응(2, 3, 4), 안전성 평가 격차(6, 7)가 한꺼번에 '속도 조절' 이야기로 이어짐. 그리고 AI 검색 유입은 서치콘솔에서 처음 직접 확인할 수 있으니 우리 콘텐츠 지표부터 열어보는 것을 권장(5)."
+}
