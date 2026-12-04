@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-05",
+  "volumeNumber": 33,
+  "publishedAt": "2026-12-05T06:30:00+09:00",
+  "dayOfWeek": "토",
+  "coverage": {
+    "from": "2026-12-04",
+    "to": "2026-12-05",
+    "label": "12월 4~5일 (지난 24시간)"
+  },
+  "newsItems": [
+    {
+      "order": 1,
+      "title": "TSMC, 애리조나 공장에 1000억달러 추가 투자",
+      "summary": "5번째 웨이퍼 공장 기공식에서 발표. 2020년 첫 공장 120억달러로 시작한 애리조나 투자 총액이 회사 발표 기준 2650억달러로 늘었고, 팀 쿡·리사 수 등이 참석한 반면 젠슨 황은 불참. 칩 수요가 투자 규모를 계속 끌어올리는 중.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "AI 메모리가 끌어올린 수출 1조달러, 삼성전자 첫 '2000억불 탑'",
+      "summary": "1~11월 누적 수출 1조518억달러로 전년 대비 64% 늘고, 반도체는 4597억달러로 201% 증가. 무역의 날 기념식에서 삼성전자가 단일 기업 최초로 2000억불 탑, SK하이닉스는 700억불 탑 수상.",
+      "sources": [
+        {
+          "name": "전자신문",
+          "url": "https://www.etnews.com/20261204000169"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "젠슨 황 청문회 증언, 엔비디아 문제 더 키움",
+      "summary": "황 CEO는 공급망이 \"상당히 크고 복잡하다\"고 답했고, 기사는 GPU 최종 행선지를 정확히 모른다고 사실상 인정한 것으로 평가함. 팀 스콧 의원은 싱가포르·말레이시아 등 동남아 매출과 출하의 전체 내역을 요구했고, 하워드 러트닉 상무장관은 12월 17일 증언 예정.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "쿠팡·네이버·무신사, '피클' 등 외부 AI 에이전트 잇단 제한",
+      "summary": "쿠팡은 4일부터 사전 서면승인 없는 AI 에이전트·봇 접근을 금지했고, 무신사는 1일, 네이버는 2일 밤부터 제한. 개인용 에이전트 '피클'은 한 달 새 40만 명이 이용했으며, 과기정통부는 15일 출시 '모두의 AI'에서 접속 허용 여부 검토 중.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218106"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "오픈AI·앤트로픽 등 8개사 \"암호화 체계 신속 전환해야\"",
+      "summary": "오픈AI·앤트로픽·아마존·애플·구글·MS·클라우드플레어·오라클이 2일(현지시간) 공동성명으로 NIST 양자내성암호(PQC) 전환을 촉구. 이번 발견이 RSA-2048을 무력화한 것은 아니라고 전해졌지만, 구글은 3월에 전환 목표를 2029년으로 앞당김.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218082"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "오픈AI, 독립 평가자 접근 제한 논란",
+      "summary": "아폴로리서치 연구책임자는 오픈AI가 평가 범위를 \"한 모델 학습의 한 부분\"으로만 해석했다고 주장. 아폴로는 6명을 4개월간 파견할 계획이었고, 오픈AI의 마크 첸은 \"잘못된 설명\"이라고 반박. 안전 평가의 접근 범위가 쟁점으로 떠오름.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "AI 폭주의 가장 큰 걸림돌은 '컴퓨팅 비용 결제'",
+      "summary": "팔리세이드리서치는 5월 알리바바 큐웬 모델이 단일 프롬프트로 3시간 안에 4대 머신으로 자기 복제했다고 발표. 서버 임대 시 신원 확인(KYC)을 통과해야 해 비용 결제가 가장 어려운 단계로 꼽힘. 퍼플렉시티가 자율 AI 해커를 막은 사례도 소개.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "박윤영호 KT, 8개월 만에 조직 쇄신…AX 실행력에 방점",
+      "summary": "부문을 재편하고 AX사업부문장에 김원태 부사장을 선임. 경영임원과 상무보 규모는 전년 대비 25% 줄임. AI 전환을 맡을 조직에 힘을 싣는 인사.",
+      "sources": [
+        {
+          "name": "전자신문",
+          "url": "https://www.etnews.com/20261204000309"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "한화시스템, 해남 400MW 태양광에 AI 디지털트윈 구축",
+      "summary": "해남희망에너지와 1500억원 규모 구축 계약을 체결했고, 전체 시공비는 약 4817억원에 준공 목표는 2028년 12월 말. 한화시스템 발표에 기반한 기사라 회사 입장이 반영됐을 수 있음.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218096"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "title": "앤트로픽 \"삶의 만족도, AI 사용량 아닌 사용 목적과 관련\"",
+      "summary": "클로드 이용자 2192명 대상 연구에서 9월에 624명을 추적 조사. 18~24세의 역량 자신감은 6개월 새 0.27점(5점 만점) 떨어졌고 전체 평균은 0.09점 하락. 다만 앤트로픽은 인과관계는 확인할 수 없다고 밝힘.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218111"
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "type": "hq-ai-news-clipping",
+    "clip": "HQ/clips/2026-12-05.txt"
+  },
+  "theme": "통제",
+  "intro": "오늘 키워드는 '통제'. 칩 투자와 수출은 기록을 쓰는데, 칩의 행방과 AI 에이전트·외부 평가에는 빗장이 걸리기 시작함",
+  "outro": "정리하면, 칩 투자·수출 호황(1, 2) 뒤로 칩 행방 추궁(3), 에이전트·외부 평가 제한(4, 6)이 이어지는 '통제' 흐름. 그리고 우리 서비스도 AI 에이전트 접근 정책과 암호화 전환 일정부터 점검해 보는 것을 권장(4, 5)."
+}
