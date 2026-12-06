@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-07",
+  "volumeNumber": 35,
+  "publishedAt": "2026-12-07T06:30:00+09:00",
+  "dayOfWeek": "월",
+  "coverage": {
+    "from": "2026-12-06",
+    "to": "2026-12-07",
+    "label": "12월 6~7일 (지난 24시간)"
+  },
+  "newsItems": [
+    {
+      "order": 1,
+      "title": "삼성전자, 미국 데이터센터 냉각업체 모덱서스 20조원에 인수 막바지 협상",
+      "summary": "블룸버그 보도로 인수가는 150억달러(약 20조원)이며 이르면 다음 주 발표 가능성이 있으나 결렬 가능성도 언급됨. 모덱서스의 7~9월 데이터센터 부문 매출은 4억3970만달러로 전년 동기 대비 95% 증가. AI 데이터센터 병목이 칩에서 냉각으로 옮겨가는 신호.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218144"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "오픈AI, 4분기 내부 매출 목표 미달 보도",
+      "summary": "WSJ에 따르면 11월 수치가 분기 내부 전망보다 20% 가까이 낮음. 이 보도가 나스닥 선물 하락으로 이어짐. AI 성장 기대가 오픈AI 한 곳의 숫자에 크게 걸려 있다는 점이 드러남.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "삼성·SK하이닉스, 범용 메모리 기판값 인상 확산",
+      "summary": "삼성전자가 기판 업체들과 PC·서버용 DDR5 패키지 기판 가격을 15% 안팎 올리기로 합의했고, SK하이닉스도 추가 인상 폭을 협의 중. 국내 기판 5사의 최대 영업이익률은 3분기까지 18%대. HBM 호황이 범용 메모리와 부품 가격까지 번지는 중.",
+      "sources": [
+        {
+          "name": "전자신문",
+          "url": "https://www.etnews.com/20261204000269"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "젠슨 황 청문회 여파, 오픈소스 AI 개발자들 긴장",
+      "summary": "12월 3일 상원 은행위원회 청문회에서 앤디 김 의원이 중국의 '산업적 규모의 AI 증류'를 언급. 엔비디아는 같은 주 오픈 웨이트 모델 네모트론 4 계열을 공개했고 허깅페이스 인수(약 130억달러)에도 합의한 상태. 오픈 모델이 엔비디아 칩과 정치 리스크에 함께 묶임.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "오픈AI·앤트로픽 \"암호 취약점 발견, 당장 위협은 아님\"",
+      "summary": "두 회사가 인터넷 암호의 수학적 기반에서 약점을 찾았다고 밝혔고, NSA 등은 \"즉각적이고 광범위한 위협은 아님\"이라고 성명. 아마존·애플·구글·메타·마이크로소프트 등 9개사가 양자내성암호 전환 가속 성명에 참여. RSA·타원곡선 암호를 쓰는 서비스는 전환 일정 점검 필요.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "NSA, AI 기업의 암호 연구 광범위 제한 검토",
+      "summary": "익명 소식통 2명에 따르면 민간 AI 인력에 보안 인가를 요구하는 방안까지 포함. 구글은 11월, 앤트로픽은 10월부터 NSA 요청으로 AI 기반 암호 연구를 중단한 상태. 연구 자유와 국가 안보가 정면으로 부딪히는 첫 사례.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "앤트로픽, 공개 최고 모델 '페이블 5.2' 넘는 미공개 모델 확인",
+      "summary": "재러드 카플란 CSO가 블로그에서 AECI 점수를 공개. 8월 모델 약 175.8점, 9월 181.8점, 11월 186.3점으로 페이블 5.2(약 179.4점)를 앞섬. 다리오 아모데이 CEO는 차세대 모델 사전학습을 최소 6주 늦추겠다고 밝힘.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218152"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "퍼플렉시티, 자율 AI 해커 공격 차단…다른 기업 2곳은 뚫림",
+      "summary": "정점인 11월 2일 13분 동안 약 4만8000건의 요청을 보내 2만8000개 경로를 탐색. 오픈소스 에이전트 프레임워크 '케언'이 쓰였고, 다른 한 곳에서는 고객 작업 공간 관리자 권한까지 확보. 에이전트 공격은 사람 속도를 넘어서므로 비정상 요청 감지 체계 필요.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://aitimes.com/news/articleView.html?idxno=218153"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "유튜브, 'fully AI' 음원은 구독 수익 정산에서 제외",
+      "summary": "음원을 삭제하거나 광고 수익을 막는 것은 아니고 구독료 정산에서만 뺌. AI로 만든 목소리 모방곡을 검색해 삭제 요청하는 도구도 도입. 음악 플랫폼의 AI 음원 대응 기준이 '금지'보다 '수익 배분'에서 갈리는 중.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "title": "바이브 코딩 스타트업 애니씽, 1억달러 가치 평가 1년 만에 AI 앱 빌더 종료",
+      "summary": "작년 1100만달러를 1억달러 가치로 투자받았으나 앱 편집기는 12월 11일 비활성화, 호스팅은 2027년 1월 4일 중단. 프로젝트 내보내기는 3월 4일까지 가능. 이 서비스를 쓰던 팀은 데이터 백업과 이전 필요.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "type": "hq-ai-news-clipping",
+    "clip": "HQ/clips/2026-12-07.txt"
+  },
+  "theme": "규제",
+  "intro": "오늘 키워드는 '규제'. AI가 암호 수학까지 건드리자 정부가 연구를 조이고, 엔비디아는 청문회로 흔들림",
+  "outro": "정리하면, 암호 취약점 발견(5)이 NSA의 연구 제한 검토(6)로 이어졌고, 오픈AI 매출(2)과 엔비디아 청문회(4)는 AI 투자 열기를 흔드는 중. 그리고 AI 앱 빌더나 에이전트 서비스는 종료·공격 사례(8, 10)가 나온 만큼 내보내기 백업과 비정상 요청 점검을 미리 해두는 것을 권장."
+}
