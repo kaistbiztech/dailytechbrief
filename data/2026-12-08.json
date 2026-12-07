@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-08",
+  "volumeNumber": 36,
+  "publishedAt": "2026-12-08T06:30:00+09:00",
+  "dayOfWeek": "화",
+  "coverage": {
+    "from": "2026-12-07",
+    "to": "2026-12-08",
+    "label": "12월 7~8일 (지난 24시간)"
+  },
+  "newsItems": [
+    {
+      "order": 1,
+      "title": "삼성전자·SK하이닉스 6%대 급락, 코스피 5% 하락",
+      "summary": "4일 삼성전자 6.07%, SK하이닉스 6.28% 급락하고 코스피는 5.01% 내린 5241.55로 마감. WSJ가 오픈AI의 11월 말 연환산 매출이 약 500억달러(약 70조원)로 내부 4분기 목표보다 20% 가까이 낮다고 보도했고, 엔비디아는 7.81% 하락하며 10-Q 제출 지연과 내부통제 '중대한 결함'을 공시함. AI 수익성 의구심이 반도체 전반으로 번짐.",
+      "sources": [
+        {
+          "name": "segye.com",
+          "url": "https://www.segye.com/newsView/20261207500858"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "테슬라·스페이스X, 합병 협상 결렬",
+      "summary": "테슬라가 공시에서 특별위원회가 밸류에이션 등 조건에 합의하지 못했다고 밝히고 위원회를 해산함. 테슬라 주가는 9% 안팎 하락 출발이 예상됨. 2월 xAI와 합친 스페이스X가 6월 상장한 만큼 머스크의 AI 통합 구상에 차질.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "엔비디아, 2019년 멜라녹스 인수 승인 때 중국과 비공개 합의",
+      "summary": "69억달러 인수를 중국 반독점 당국이 승인하는 조건으로 비공개 조항에 합의했고, 그중 하나는 멜라녹스 핵심 기술을 미국으로 옮기지 않는다는 내용. 딥시크 V3가 H800으로 600만달러 미만에 학습된 배경으로 지목됨. 엔비디아는 논평 요청에 응하지 않음.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "미 NSA, AI 암호학 연구 제한 검토…구글·앤트로픽 일시 중단",
+      "summary": "로이터 인용 보도로, AI 기업 직원이 민감한 암호 연구를 하려면 보안 인가를 받게 하는 방안을 검토 중. 구글은 11월부터 사실상 중단, 앤트로픽은 10월부터 중단 상태. NSA 등은 당장 광범위한 위협은 아니라면서도 양자내성암호(PQC) 전환을 서두르라고 권고함.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218165"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "아모데이 \"전 세계 AI 개발 일시 중단 지지, 중국 동참이 조건\"",
+      "summary": "7일 X에 올린 글이 하루 만에 110만 조회를 넘김. 앤트로픽은 최첨단 모델로 차세대 모델을 개발하기 전 14일 대기 기간을 두고, 다음 모델 사전학습도 11월에서 내년 1월로 최소 6주 미룸. 이런 조치로 안전·정렬 연구에 최소 1~2년을 벌 수 있다는 입장.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218199"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "오픈AI, 학교 총격 소송 기각 신청…법원은 챗GPT 대화 비공개 요청 거절",
+      "summary": "법원이 가해자의 챗GPT 대화 기록이 담긴 소장 부분을 일부 가림 처리만 하고 공개하라고 판단함. 오픈AI는 챗GPT가 1800회 넘게 응답을 거부하고 500회 넘게 전문 도움을 권했다고 주장. 다만 2025년 6월 계정을 차단하고도 경찰 신고는 하지 않기로 했다는 WSJ 보도가 인용됨.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "수노, 'AI 음악' 기준 다시 쓰겠다며 새 표기 도입",
+      "summary": "프롬프트 한 번으로 만든 곡은 단순 고지, 여러 번 손댄 곡은 '사람 개입 있음'으로 표시하는 방식. 수노는 플랫폼 곡의 80% 넘게 커스텀 모드를 쓴다고 밝힘. 유튜브가 완전 AI 곡 수익 창출을 막은 가운데, 티달이 제거할 AI 곡의 94%가 수노 곡이라는 보도도 인용됨.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "코히어, 오픈소스 음성인식 '트랜스크라이브 2'와 초소형판 공개",
+      "summary": "20억 파라미터로 단어 단위 타임스탬프와 언어 자동 감지를 더했고, 4억5000만 파라미터 나노판은 일반 기기에서 구동 가능. 허깅페이스 OpenASR 순위 1위 오픈 모델이며 일레븐랩스 Scribe v3를 앞선다는 자사 주장. 받아쓰기 앱에 바로 붙일 후보.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "클로드, 주행 소음 2분 녹음만으로 고장 원인 맞혀",
+      "summary": "레딧 이용자가 시속 약 32km로 달리며 녹음한 소리를 약 18분 분석해 뒷바퀴 베어링을 지목했고, 다음 날 정비소 진단과 같았음. 한 건으로 일반화하기는 어렵다고 기사도 단서를 붙임.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218195"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "title": "인스팅트·도어대시, 대화로 주문하는 에이전트 배달 제휴",
+      "summary": "계정을 한 번 연결하고 문자로 요청하면 에이전트가 주문함. 지난달 공개된 도어대시 유출은 2억7300만 명 이상 영향이라는 점. 우버는 지난 분기 3억2000만 건 중 에이전트 주문이 500명뿐이라 실사용은 아직 초기.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "type": "hq-ai-news-clipping",
+    "clip": "HQ/clips/2026-12-08.txt"
+  },
+  "theme": "불안",
+  "intro": "오늘 키워드는 '불안'. AI 수익성부터 칩 통제, 암호 안전, 개발 속도 조절까지 업계 전반에 브레이크를 걸자는 목소리가 커짐",
+  "outro": "정리하면, 오픈AI 매출 정체와 엔비디아 공시(1), 칩 통제 논란(3), 암호 연구 제한(4), 개발 속도 조절 논의(5)가 모두 'AI 속도 조절' 이야기. 그리고 AI 서비스에 계정을 연결하기 전에는 보안 사고 이력과 권한 범위부터 확인하는 것을 권장(10)."
+}
