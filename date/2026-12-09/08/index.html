@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>450만 줄 '특이점 해소' 증명 코드 공개 — 데일리 테크 브리프 2026.12.09</title>
+<meta name="description" content="60년 넘은 수학 난제 '특이점 해소'를 풀었다는 450만 줄짜리 린 증명 코드가 익명으로 공개됐고, AI가 쓰였는지에 관심이 쏠립니다.">
+<link rel="canonical" href="https://technews.growseoul.com/date/2026-12-09/08/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="450만 줄 '특이점 해소' 증명 코드 공개">
+<meta property="og:description" content="60년 넘은 수학 난제 '특이점 해소'를 풀었다는 450만 줄짜리 린 증명 코드가 익명으로 공개됐고, AI가 쓰였는지에 관심이 쏠립니다.">
+<meta property="og:image" content="https://technews.growseoul.com/date/2026-12-09/og.png">
+<meta property="og:url" content="https://technews.growseoul.com/date/2026-12-09/08/">
+<meta property="og:site_name" content="KAIST 경영대학 테크 네트워크 · 데일리 테크 브리프">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="450만 줄 '특이점 해소' 증명 코드 공개">
+<meta name="twitter:description" content="60년 넘은 수학 난제 '특이점 해소'를 풀었다는 450만 줄짜리 린 증명 코드가 익명으로 공개됐고, AI가 쓰였는지에 관심이 쏠립니다.">
+<meta name="twitter:image" content="https://technews.growseoul.com/date/2026-12-09/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.min.css">
+<style>
+:root{--bg:#fff;--bg-tint:#f3f1ec;--ink:#0a0a14;--ink-soft:#2d2d3a;--ink-mute:#777783;--rule:#e6e6ea;--rule-soft:#f2f2f5;--kaist-blue:#1f4899;--kaist-blue-deep:#15326b}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--bg);color:var(--ink);font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.brand{border-bottom:1px solid var(--rule);padding:18px 0}
+.brand a{display:flex;align-items:center;justify-content:center;gap:12px}
+.brand img{height:48px;width:auto}
+.brand span{font-size:18px;font-weight:700;letter-spacing:-.015em}
+.mast{background:var(--kaist-blue);color:#fff;padding:16px 0}
+.mast-inner{max-width:760px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;font-weight:600}
+.mast-inner a{opacity:.92}.mast-inner a:hover{opacity:1;text-decoration:underline}
+.mast-inner b{font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-.01em}
+main{max-width:760px;margin:0 auto;padding:36px 24px 24px}
+.num-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.num{font-family:'Inter',sans-serif;font-weight:800;font-size:40px;line-height:1;color:var(--kaist-blue);letter-spacing:-.03em}
+.badge{font-size:12px;font-weight:700;padding:3px 8px;border-radius:3px;border:1px solid var(--rule);color:var(--ink-mute)}
+.badge.ok{border-color:#cfe0d4;color:#2f6b43;background:#f1f8f3}
+.badge.clip{border-color:#f0d9b5;color:#8a5a12;background:#fdf6ea}
+h1{font-size:clamp(24px,4.6vw,32px);line-height:1.3;letter-spacing:-.02em;font-weight:800;margin-bottom:22px}
+.oneline{background:var(--bg-tint);border-left:4px solid var(--kaist-blue);padding:16px 18px;font-size:18px;line-height:1.65;font-weight:600;color:var(--ink);margin-bottom:8px;border-radius:0 4px 4px 0}
+section{margin-top:34px}
+h2{font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--kaist-blue);border-top:3px solid var(--ink);padding-top:12px;margin-bottom:14px}
+section p{font-size:17px;line-height:1.8;color:var(--ink-soft);margin-bottom:12px}
+.why{display:grid;gap:10px}
+.why div{border:1px solid var(--rule);border-radius:4px;padding:14px 16px}
+.why b{display:inline-block;font-size:13px;font-weight:800;color:#fff;background:var(--kaist-blue);border-radius:3px;padding:2px 8px;margin-bottom:6px}
+.why p{margin:0;font-size:16px}
+.gloss{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gloss div{background:var(--rule-soft);border-radius:4px;padding:14px 16px}
+.gloss dt{font-weight:800;font-size:16px;margin-bottom:4px}
+.gloss dd{font-size:15px;line-height:1.65;color:var(--ink-soft)}
+ul.think{list-style:none}
+ul.think li{position:relative;padding:10px 0 10px 26px;border-bottom:1px solid var(--rule);color:var(--ink-soft);line-height:1.7}
+ul.think li::before{content:"?";position:absolute;left:0;top:10px;font-family:'Inter',sans-serif;font-weight:800;color:var(--kaist-blue)}
+.src{display:flex;flex-direction:column;gap:8px}
+.src a{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--kaist-blue);border-radius:4px;padding:12px 14px;color:var(--kaist-blue);font-weight:700;transition:all .15s}
+.src a:hover{background:var(--kaist-blue);color:#fff}
+.src small{display:block;font-weight:500;font-size:13px;opacity:.8;margin-top:2px}
+.notes{margin-top:14px;font-size:14px;color:var(--ink-mute);line-height:1.7}
+.notes li{margin-left:18px}
+.fine{margin-top:18px;font-size:13px;color:var(--ink-mute)}
+nav.pn{max-width:760px;margin:24px auto 0;padding:0 24px 56px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+nav.pn a{border:1px solid var(--rule);border-radius:4px;padding:14px 16px;transition:all .15s;min-height:84px}
+nav.pn a:hover{border-color:var(--kaist-blue);background:var(--rule-soft)}
+nav.pn small{display:block;font-size:12px;font-weight:700;color:var(--kaist-blue);margin-bottom:4px}
+nav.pn span{font-size:15px;font-weight:600;line-height:1.4}
+nav.pn .next{text-align:right}
+nav.pn .back{grid-column:1/-1;text-align:center;background:var(--kaist-blue);color:#fff;border-color:var(--kaist-blue);min-height:0;font-weight:700}
+nav.pn .back:hover{background:var(--kaist-blue-deep);color:#fff}
+nav.pn .empty{visibility:hidden}
+@media (max-width:640px){
+  html,body{font-size:16px}
+  .brand img{height:38px}.brand span{font-size:15px}
+  main{padding:26px 18px 16px}
+  .num{font-size:32px}
+  .oneline{font-size:16.5px}
+  section p{font-size:16px}
+  .gloss{grid-template-columns:1fr}
+  nav.pn{padding:0 18px 40px}
+  nav.pn a{min-height:0}
+  nav.pn .empty{display:none}
+  nav.pn{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="brand"><a href="/"><img src="/KCB_Logo.png" alt="KAIST College of Business"><span>KAIST 경영대학 테크 네트워크</span></a></header>
+<div class="mast"><div class="mast-inner">
+  <a href="/date/2026-12-09/">← 데일리 테크 브리프 2026.12.09 수요일</a>
+  <b>08 / 10</b>
+</div></div>
+<main>
+  <div class="num-row"><div class="num">08</div><span class="badge ok">원문 확인 후 작성</span></div>
+  <h1>450만 줄 '특이점 해소' 증명 코드 공개</h1>
+  <p class="oneline">60년 넘은 수학 난제 '특이점 해소'를 풀었다는 450만 줄짜리 린 증명 코드가 익명으로 공개됐고, AI가 쓰였는지에 관심이 쏠립니다.</p>
+
+  <section><h2>무슨 일인가</h2><p>미국 고등연구소(IAS)의 바르가브 바트와 프린스턴대 야노시 콜라르 교수는 6일(현지시간) 익명 연구자에게 받은 증명 코드를 공개했습니다. 양의 표수와 혼합 표수라는 수 체계에서 특이점 해소와 준안정 축소를 증명했다는 내용입니다. 두 사람은 약 450만 줄 코드가 며칠에 걸쳐 자신들의 컴퓨터에서 정상적으로 컴파일됐다고 밝혔고, 자신들은 증명에 수학적으로 기여하지 않았다고 했습니다.</p><p>증명은 일반 논문이 아니라, 증명이 논리적으로 맞는지 컴퓨터가 확인할 수 있는 언어 '린(Lean)'으로 쓰였습니다. 수학자이자 린 개발 기여자인 리카르도 브라스카는 7일, 구글 딥마인드가 미리 린으로 적어 둔 명제와 대조해 이 코드가 별도 가정 없이 린의 표준 공리만으로 명제를 증명한다고 확인했습니다.</p><p>다만 전체 검증 실행 기록은 아직 공개되지 않았고 대수기하학 전문가 검토도 남아 있습니다. 증명을 AI가 코드로 옮긴 것인지, AI가 문제 풀이에도 참여했는지, 작성자가 누구인지, 얼마나 걸렸는지는 알려지지 않았습니다.</p></section>
+  <section><h2>배경 — 왜 지금</h2><p>특이점 해소는 다항식으로 나타낸 도형의 뾰족한 점이나 교차점처럼 다루기 어려운 부분을 매끄러운 구조로 바꾸는 문제입니다. 히로나카 헤이스케가 1964년 실수·복소수 같은 표수 0 체계에서 증명해 1970년 필즈상을 받았지만, 다른 수 체계 전반에 대한 증명은 난제로 남아 있었습니다.</p><p>수학계는 코드 규모를 보고 AI 사용 가능성을 제기합니다. 2017년부터 쌓은 린 수학 라이브러리 매스립이 약 200만 줄인데 이번 코드는 두 배가 넘습니다. 지난 10월 연구기관 레졸루션은 앤트로픽 '클로드 페이블 5.1'을 주로 써서 히로나카의 기존 정리를 약 60만 줄 린 코드로 옮겼고, 약 일주일과 토큰 비용 13만5000달러(약 1억8천만원)가 들었습니다.</p></section>
+  <section><h2>왜 중요한가</h2><div class="why"><div><b>산업</b><p>컴퓨터가 검증할 수 있는 형태로 증명을 내는 방식이 퍼지면, AI가 만든 수학 결과도 사람이 일일이 읽지 않고 신뢰를 쌓을 수 있는 길이 열릴 수 있습니다.</p></div><div><b>일</b><p>연구 성과를 누가 어떻게 만들었는지 밝히지 않은 채 결과만 나오는 일이 늘면, 기여자 표시와 검증 절차에 대한 새 기준이 필요해질 수 있습니다.</p></div><div><b>생활</b><p>당장 생활에 미치는 영향은 작지만, AI가 순수 수학 난제까지 다루게 됐다는 신호로 볼 수 있습니다.</p></div></div></section>
+  <section><h2>어려운 말 풀이</h2><dl class="gloss"><div><dt>린(Lean)</dt><dd>수학 증명을 코드로 적으면 컴퓨터가 논리적으로 맞는지 하나하나 확인해 주는 프로그래밍 언어입니다.</dd></div><div><dt>특이점 해소</dt><dd>도형의 뾰족하거나 꼬인 점을 매끄러운 모양으로 바꾸어 다루기 쉽게 만드는 대수기하학 문제입니다.</dd></div><div><dt>표수</dt><dd>수 체계의 성질을 나타내는 값입니다. 실수·복소수는 표수 0이고, 일정 수에서 0으로 돌아오는 체계는 양의 표수입니다.</dd></div><div><dt>공리</dt><dd>증명 없이 참으로 받아들이는 가장 기본적인 전제입니다.</dd></div></dl></section>
+  <section><h2>더 생각해 볼 점</h2><ul class="think"><li>컴퓨터가 검증을 통과시킨 증명이라도 사람이 이해하지 못한다면, 수학계는 이를 '풀렸다'고 받아들여야 할까요?</li><li>작성자가 익명으로 남는 이유는 무엇일 수 있으며, 이것이 성과 평가에 어떤 영향을 줄까요?</li></ul></section>
+  <section><h2>원문 · 출처</h2><div class="src"><a href="https://www.aitimes.com/news/articleView.html?idxno=218213" target="_blank" rel="noopener"><span>AI타임스 원문 보기<small>2026.12.08 · 바이브 매스 랩, 네이처, 아비셰크 사하 교수 X 게시글 인용</small></span><span>↗</span></a></div><p class="fine">이 페이지는 아래 원문을 직접 읽고, 원문에 근거가 있는 사실만으로 썼습니다. 원화는 기사에 적힌 환산값을 우선 쓰고, 없으면 1달러≈1,340원으로 어림했습니다.</p></section>
+</main>
+<nav class="pn">
+  <a class="prev" href="/date/2026-12-09/07/"><small>← 이전 기사 · 07</small><span>엔비디아가 중국 규제당국과 맺은 비공개 조건이 딥시크 성장에 도움 됐다는 보도</span></a>
+  <a class="next" href="/date/2026-12-09/09/"><small>다음 기사 → · 09</small><span>텐센트, AI로 미해결 수학 문제 65개 풀었다고 발표</span></a>
+  <a class="back" href="/date/2026-12-09/#news-8">2026.12.09 호 전체 보기</a>
+</nav>
+</body>
+</html>
