@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-10",
+  "volumeNumber": 38,
+  "publishedAt": "2026-12-10T06:30:00+09:00",
+  "dayOfWeek": "목",
+  "coverage": {
+    "from": "2026-12-09",
+    "to": "2026-12-10",
+    "label": "12월 9~10일 (지난 24시간)"
+  },
+  "newsItems": [
+    {
+      "order": 1,
+      "title": "오픈AI \"올해 현금 450억달러 소진 전망\", 자금 압박 부각",
+      "summary": "WSJ 보도 기준 2030년까지 약정이 7500억달러이고 보유 현금은 약 1000억달러(약 132조원)이며, 연환산 매출은 11월 말 약 500억달러로 두 달째 정체. 10월 투자 라운드는 목표 300억달러의 절반에도 못 미쳤고, 앤트로픽은 지난달 상장 후 공모가보다 약 37% 높게 거래 중.",
+      "sources": [
+        {
+          "name": "fnnews.com",
+          "url": "https://www.fnnews.com/news/202612091101156145"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "삼성전자, 미국 모덱서스 145억달러(약 19조원)에 인수",
+      "summary": "AI 데이터센터 냉각·공조 업체 지분 100%를 사들이는 계약을 이사회가 9일 승인. 삼성 역대 최대 M&A로 2017년 하만(80억달러)의 약 두 배 규모이며, 2025년 인수한 유럽 플랙트와 함께 냉각 사업을 키우는 구상.",
+      "sources": [
+        {
+          "name": "fnnews.com",
+          "url": "https://www.fnnews.com/news/202612090812305294"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "구글, '제미나이 에이전트' 글로벌 출시…클로드·GPT도 골라 씀",
+      "summary": "9일(현지시간) 출시를 시작했고, 반복 업무를 맡는 전문 에이전트 '미니'도 공개. 미니는 이름·이메일 주소·권한을 줘서 단체 대화에도 참여시킬 수 있음. 경쟁사 모델을 함께 쓰게 열어 둔 점이 특징.",
+      "sources": [
+        {
+          "name": "news.nate.com",
+          "url": "https://m.news.nate.com/view/20261210n00781"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "MS 브래드 스미스 \"2027년 상반기까지 AI 안전법 통과를\"",
+      "summary": "8일 블로그에서 'AI가 통제를 벗어나고 있다'며 위험 모델 출시를 정부가 막거나 늦출 수 있는 법적 권한을 요구. 최상위 모델을 다루는 클라우드 업체에 은행식 고객확인(KYC) 도입도 제안. 업계가 먼저 규제를 요청하는 흐름이 뚜렷해짐.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "앤트로픽, 클로드의 암호 해독 기법 개발 금지",
+      "summary": "8일 이용정책을 바꿔 널리 쓰는 암호를 깨는 새 방법이나 그 기반 수학 문제 풀이에 클로드를 쓰지 못하게 함. 사이버 검증 프로그램 참여 고객도 예외 없음. 암호 구현·학습·새 암호 설계는 계속 가능.",
+      "sources": [
+        {
+          "name": "theregister.com",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "오픈AI, 총격범 챗GPT 대화 경고 놓쳤다는 WSJ 보도",
+      "summary": "2025년 6월 내부 조사팀이 경찰 신고를 권고했으나 경영진·법무가 프라이버시를 이유로 보류. 2026년 2월 캐나다 텀블러리지 학교 총격으로 8명 사망·25명 이상 부상. 오픈AI는 당시엔 임박한 위협이 아니라고 판단했고 지금 기준이면 신고했을 것이라는 입장.",
+      "sources": [
+        {
+          "name": "blockmedia.co.kr",
+          "url": "https://www.blockmedia.co.kr/archives/1176456"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "젠슨 황 \"내 칩이 밀수된 게 사실\", 의회 압박 계속",
+      "summary": "3일 상원 은행위에서 중국 우회 반출을 인정. 블룸버그 통관 분석상 메가스피드는 최소 46억달러어치·엔비디아 GPU 13만6000개 이상을 들여왔고 절반 넘게 블랙웰. 10일에는 하원 정보위 비공개 청문회 출석이 예정되어 있음.",
+      "sources": [
+        {
+          "name": "fortune.com",
+          "url": "https://fortune.com/2026/12/08/nvidia-chip-smuggling-china-export-controls-know-your-customer/"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "'모두의 AI' 14일 첫 공개, 15일 정식 출시",
+      "summary": "과기정통부와 SK텔레콤·KT·카카오가 참여하는 전 국민 무료 AI 서비스이며 카카오는 '톡톡박사'를 선보임. 17일 오픈AI 성수 팝업, 메타 '뮤즈' 국내 출시 예정 등 AI 에이전트 경쟁이 한 주에 몰림.",
+      "sources": [
+        {
+          "name": "서울경제",
+          "url": "https://en.sedaily.com/business/2026/12/09/ai-for-all-debuts-dec-14-kicking-off-agent-super-week"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "업스테이지 '솔라 미니 4.5' 공개",
+      "summary": "340억 파라미터 중 30억 개를 활성화하는 구조로 A100 1장에서 구동. 아티피셜 애널리시스 지수 24.45점으로 알리바바 큐원4-35B(25점)에 근접했고 소스코드도 공개. 작은 모델로 에이전트 업무를 돌릴 선택지가 늘어남.",
+      "sources": [
+        {
+          "name": "디지털데일리",
+          "url": "https://www.ddaily.co.kr/page/view/2026120909453287233"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "title": "에스투더블유, AI 자율 모의해킹 '아트라' 16일 출시",
+      "summary": "정찰(아티)·공격(레디)·검증(테티) 에이전트 3종이 협업해 연 1~2회 하던 모의해킹을 상시화하는 방식. 합의한 범위에서 테스트하고 과부하 시 멈추는 킬 스위치, 행동 로그, 전문가 검수를 갖춤.",
+      "sources": [
+        {
+          "name": "인공지능신문",
+          "url": "https://aitimes.kr/news/articleView.html?idxno=43103"
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "type": "hq-ai-news-clipping",
+    "clip": "HQ/clips/2026-12-10.txt"
+  },
+  "theme": "통제",
+  "intro": "오늘 키워드는 '통제'. AI 규제 요구와 암호 악용 차단, 자금 압박이 한꺼번에 나오면서 속도보다 안전장치가 먼저 거론됨",
+  "outro": "정리하면, 규제 요구와 사용 제한(4, 5, 6, 7), 오픈AI의 자금 부담(1), 에이전트 경쟁(3, 8, 10)이 같은 '통제' 이야기로 이어짐. 그리고 에이전트를 도입할 때는 권한 범위와 중단 장치, 로그가 있는지 먼저 확인하는 것을 권장(10)."
+}
