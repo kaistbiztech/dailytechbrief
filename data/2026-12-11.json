@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-11",
+  "volumeNumber": 39,
+  "publishedAt": "2026-12-11T06:30:00+09:00",
+  "dayOfWeek": "금",
+  "coverage": {
+    "from": "2026-12-10",
+    "to": "2026-12-11",
+    "label": "12월 10~11일 (지난 24시간)"
+  },
+  "newsItems": [
+    {
+      "order": 1,
+      "title": "엔비디아, 지연 제출한 분기보고서에 리스크 경고 대폭 추가",
+      "summary": "위험요인 항목이 직전 분기 3개에서 11개로 늘었고, 중국 H200 매출 24억달러 중 4억달러 규모 재고 손실과 주주 집단소송 가능성도 명시함. 수출 규제와 소송이 실적 설명의 중심으로 올라옴.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "앤트로픽용 웨스트버지니아 데이터센터, 자금 문제로 공사 감속",
+      "summary": "엔스케일의 8GW급 Monarch 캠퍼스가 감속에 들어갔고 중단 가능성이 높음. 초기 1.38GW의 약 3분의 1을 앤트로픽에 제공하고 엔비디아 칩에 최대 450억달러(약 63조원)를 쓸 계획이었음. 엔스케일 상장도 2027년으로 밀림.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "AI 금융 분석 스타트업 로고(Rogo), 4억달러 시리즈 E로 기업가치 37.5억달러",
+      "summary": "8개월 전 시리즈 C(기업가치 20억달러)보다 약 1.9배 오른 평가이며 연매출은 1억달러를 넘고 고객 기업은 500곳 이상 업무 특화 AI에 돈이 몰리는 흐름.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "공화당 홀리 상원의원, AI 데이터센터 1년 건설 중단 법안 발의",
+      "summary": "전기요금 전액 부담 등 5개 요건을 채우면 예외로 하고, 수용 토지는 시장가의 150%로 보상하는 내용. 공화당 의원이 내놓은 첫 데이터센터 모라토리엄 법안이라 규제 논의가 진영을 넘어가는 신호.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "젠슨 황, 의회 출석 3회 만에 \"CEO 자격 없다\"는 말까지 나옴",
+      "summary": "비공개 청문회 뒤 팻 폴런 하원의원이 \"CEO여야 한다고 보지 않는다\"고 발언. 황은 중국 간첩 혐의를 받는 인물과의 관계를 \"심각한 개인적 실수\"라고 인정함. 엔비디아는 칩 추적 소프트웨어 '플릿 인텔리전스'로 대응.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "메타, 개인 AI 에이전트 '뮤즈' 한국 출시",
+      "summary": "구매·여행 예약·이메일 발송까지 대신 처리하며, 이용자별 독립 가상머신과 감독 에이전트 '센티널'을 적용하고 민감 작업은 승인 요청. 11번가·무신사·올리브영 등과 연동돼 네이버·카카오와 에이전트 경쟁이 본격화.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218278"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "구글, '제미나이 에이전트' 글로벌 출시하고 개인·팀용 '미니' 공개",
+      "summary": "관리자가 클로드 오퍼스 5.5·소넷 5.5를 바로 고를 수 있고, 오픈AI 모델도 다음 주 미리보기로 열림. 미니는 전용 이메일·구글 드라이브 계정을 받는 개인·팀용 비서 경쟁사 모델까지 한 화면에 묶는 쪽으로 감.",
+      "sources": [
+        {
+          "name": "VentureBeat",
+          "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "앤트로픽 '클로드 듀엣', 연구 프리뷰 끝내고 대기자 명단 폐지",
+      "summary": "프로·맥스·울트라·팀 구독자는 150개국 이상에서 사용 가능하고 커넥터 1만5000개 이상 지원. 승인 요청이 이메일·캘린더·문서 작업에서 약 3분의 1 줄었음. 유럽경제지역·영국·스위스는 아직 준비 중.",
+      "sources": [
+        {
+          "name": "siliconangle.com",
+          "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "구글, 비트코인 개인 키 해독 시간 '21초'로 줄이는 양자 알고리즘 공개",
+      "summary": "구글 퀀텀 AI와 스웨덴 KTH 연구진 추산으로 양자컴퓨터 최대 13대를 묶으면 약 21초, 1대는 약 5분. 다만 이론적 자원 추산이고 가정한 성능의 양자컴퓨터는 아직 없어 비트코인 보안 컨소시엄은 즉각 위협이 아니라고 설명.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218293"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "title": "국세청, AI 검색 넣은 '홈택스' 앱 개통",
+      "summary": "질문 의도를 파악해 세무 정보로 연결하고 음성 검색과 긴 자료 요약을 지원. 460여 개 메뉴 중 이용 패턴 기반 추천을 띄우고 화면 1400개를 새로 디자인함 연말정산 시즌 전 공공 앱의 AI 적용 사례.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218297"
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "type": "hq-ai-news-clipping",
+    "clip": "HQ/clips/2026-12-11.txt"
+  },
+  "theme": "압박",
+  "intro": "오늘 키워드는 '압박'. 엔비디아가 의회·수사·소송에 한꺼번에 몰리는 사이, 데이터센터 투자와 AI 에이전트 경쟁은 계속 속도를 냄",
+  "outro": "정리하면, 엔비디아가 보고서·의회·소송으로 압박받고(1, 5) 데이터센터 투자와 규제가 맞부딪치는 한편(2, 4), 에이전트 경쟁은 한국까지 번지는 중(6, 7, 8). 그리고 에이전트에 구매·메일 권한을 줄 때는 승인 요청 범위부터 확인하는 것을 권장(6, 8)."
+}
