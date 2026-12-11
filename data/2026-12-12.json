@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-12",
+  "volumeNumber": 40,
+  "publishedAt": "2026-12-12T06:30:00+09:00",
+  "dayOfWeek": "토",
+  "coverage": {
+    "from": "2026-12-11",
+    "to": "2026-12-12",
+    "label": "12월 11~12일 (지난 24시간)"
+  },
+  "newsItems": [
+    {
+      "order": 1,
+      "title": "딥시크, 목표 기업가치 330조원 IPO 검토",
+      "summary": "로이터 인용 보도로, 내년 2월 초 상장 신청 후 2027년 중반 상하이 과학혁신판 상장을 검토 중. 10월에 1000억위안 이상을 약 900억달러 가치로 조달했고, 연환산 매출은 약 10억달러로 전해짐. 일정과 목표는 확정이 아님.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218349"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "젠슨 황, 하원 비공개 청문회서 \"칩 소유권 유지·추적\" 약속",
+      "summary": "10일 하원 정보위 청문회에서 지역 클라우드에 공급하는 칩을 엔비디아가 계속 소유하고 'Fleet Intelligence'로 추적하겠다고 밝힘. 베라 루빈 아키텍처 서버부터 적용되며, 앞서 법무부가 메가스피드 관련 칩 밀수 혐의로 3명을 기소한 데 따른 대응. 서버 업체 역할과 매출 처리 방식에 영향 줄 가능성.",
+      "sources": [
+        {
+          "name": "siliconangle.com",
+          "url": "https://siliconangle.com/2026/12/10/jensen-huang-pledges-to-tackle-chip-smuggling-in-latest-congressional-hearing/"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "앤트로픽, AI 연구 자동화 위험 '낮음'에서 '불확실'로 상향",
+      "summary": "8월 위험 보고서를 고쳐 최신 모델('모델 7')이 내부 경고 기준을 넘었다고 밝힘. 다음 주력 모델의 사전학습은 1월로 미루고, 새 모델을 연구에 쓰기 전 14일 대기하는 방안도 시험 중. 개발사가 직접 자동화 위험을 공시 항목으로 올림.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "오픈AI, 'GPT-6.3 아스트라' 출시",
+      "summary": "API 가격은 입력 100만 토큰당 8달러, 출력 40달러로 이전 버전과 같음. 문제당 최대 24시간 작업하는 '지속 추론' 모드를 넣었고, 사이버 보안 위험은 준비태세 프레임워크 최고 등급 'Critical'로 분류됨. 터미널벤치 4.1에서 67.3%를 기록했다는 건 오픈AI 자체 발표.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "오픈AI, 상하이에 첫 중국 자회사 설립",
+      "summary": "'아올리안(상하이) 공급망관리'로 10월 12일 자유무역구에 등록됐고 자본금은 50만위안. 오픈AI 계열 OAI 인터내셔널이 전액 출자했으며 공급망·하드웨어 사업용. 차이징 보도 기반이고, 챗GPT는 중국 본토에서 여전히 이용 불가.",
+      "sources": [
+        {
+          "name": "technode.com",
+          "url": "https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "런레이어, 시리즈B 9000만달러 유치",
+      "summary": "기업가치 8억5000만달러로 아이코닉이 주도했고 사티아 나델라, 무스타파 술레이만 등이 엔젤로 참여. 1년 새 세 번째 라운드로 누적 1억3200만달러. MCP 서버에 보안·거버넌스를 얹고 커넥터 1만8000개 이상 제공. 에이전트 연결이 늘수록 통제 도구 수요도 커지는 흐름.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "미국, 중국산 AI 모델 다운로드 시 신원 확인 의무화 추진",
+      "summary": "고트하이머·물라나르 의원이 초당적으로 발의한 TRACE 법안으로, 중국·러시아·이란·북한 등 지정국의 고성능 모델과 파생 모델이 대상. 플랫폼은 위반당 최대 5만달러, 허위 정보를 낸 이용자는 최대 1만달러 부과. 이용 자체를 금지하는 법안은 아니지만 국내 오픈 모델 활용에도 영향 줄 수 있음.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218348"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "구글 14년차 엔지니어, \"무모한 AI 개발 속도\" 비판하며 사임",
+      "summary": "제프 클링너가 자율 무기용 AI를 개발하지 않겠다던 약속을 구글이 깼다고 주장. 구글이 2025년 AI 원칙에서 해당 금지 조항을 뺐고 올해 국방부와 AI 공급 계약을 맺은 점을 근거로 듦. 안전 인력 이탈 흐름이 이어지는 모양새.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "앤트로픽 '클로드 듀엣' 정식 출시, 한국 포함 153개국",
+      "summary": "10일 대기자 명단 없이 개방됐고 프로·맥스·울트라·팀 구독자는 추가 요금 없이 사용 가능. 기본 모델은 오퍼스 5.5, 연동 커넥터는 1만5000개 이상, 사용 한도는 클로드·클로드 코드와 공유. EEA·영국·스위스는 아직 제외.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218345"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "title": "메타 '뮤즈', 국내 출시 첫날 일간 사용자 27만명",
+      "summary": "10일 출시 후 와이즈앱·리테일 추정으로 일간 사용자 약 27만명, 설치 40만건. 같은 날 피클은 일간 98만명이라 격차는 큼. 표본 5139만명 기반의 비공식 추정치라 참고용.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218360"
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "type": "hq-ai-news-clipping",
+    "clip": "HQ/clips/2026-12-12.txt"
+  },
+  "theme": "통제",
+  "intro": "오늘 키워드는 '통제'. 칩 소유권부터 모델 다운로드 신원 확인, 연구 자동화 위험 평가까지 AI를 누가 어떻게 관리하느냐가 한꺼번에 불거짐",
+  "outro": "정리하면, 칩 추적(2), 모델 다운로드 신원 확인(7), 연구 자동화 위험 공시(3)까지 '누가 AI를 통제하나'가 이번 주 공통 주제. 그리고 에이전트 도구를 쓰는 팀은 연결 권한과 커넥터 목록부터 점검해 두는 것을 권장(6, 9)."
+}
