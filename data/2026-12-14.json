@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-14",
+  "volumeNumber": 42,
+  "publishedAt": "2026-12-14T06:30:00+09:00",
+  "dayOfWeek": "월",
+  "coverage": {
+    "from": "2026-12-13",
+    "to": "2026-12-14",
+    "label": "12월 13~14일 (지난 24시간)"
+  },
+  "newsItems": [
+    {
+      "order": 1,
+      "title": "오픈AI, 11월 매출 목표 대부분 못 채웠다는 보도",
+      "summary": "WSJ 보도를 인용해 기업용 제품 매출이 목표에 42% 못 미치고, 기업 고객 매출은 전월 대비 약 1% 성장에 그침(소비자 부문은 6%). 연 환산 매출 11월 말 약 500억달러(약 67조원) 수준. 가파르던 성장세가 처음으로 시험받는 신호.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "텍사스 데이터센터 계획 4조달러, 3곳 중 2곳은 고객도 없어",
+      "summary": "전력망 연결을 신청한 429곳 중 286곳(67%)이 컴퓨팅을 쓸 고객과 계약을 못 맺음. 신청 전력 177.4GW는 텍사스 역대 최대 수요(91.1GW)의 두 배에 가까움. 계획과 실제 수요의 간격이 커지는 중.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "화웨이 AI 칩 '어센드' 출하 100만개 돌파",
+      "summary": "순환 회장이 5년 내 출하량 10배 전망을 밝혔고, 올해 매출은 사상 처음 1조위안 넘을 전망. 차세대 '어센드 960DT'는 내년 1분기로 9개월 앞당김. 공급 부족 속에서도 중국 자체 칩 생태계가 빠르게 커지는 중.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218384"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "젠슨 황, 하원 정보위 비공개 청문회서 또 곤욕",
+      "summary": "12월 10일 여러 시간 질의를 받았고, WSJ는 의회가 '메가스피드' 문제를 계기로 상무부의 수출 통제 관리 전반을 들여다보는 쪽으로 범위를 넓힌다고 전함. 엔비디아 중국 관련 리스크가 기업 문제에서 정책 점검으로 번질 가능성.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "영국 항소법원 \"사진으로 학습해도 AI 모델이 불법 복제물은 아님\"",
+      "summary": "10일 게티이미지가 스태빌리티 AI를 상대로 낸 소송에서 재판관 3명 만장일치로 항소 기각. 모델 가중치는 저작권법상 '물품'(물리적 형태)에 해당하지 않는다는 판단이며, 학습 과정 자체의 침해 여부는 이번 심리 대상이 아니었음.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218379"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "뉴섬 캘리포니아 주지사, 퇴임 앞두고 AI 규제 강화",
+      "summary": "올해 다섯 번째 AI 행정명령에 서명하며 AI의 자기 개발 가속(RSI) 제한을 추진. AI로 인한 대규모 해고는 2027년 1월 1일부터 신고 의무(75명 이상 사업장, 30일 내 50명 이상). 한국 기업도 미국 법인이 있다면 점검 필요.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218395"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "오픈AI, 'GPT-6.3 아스트라' 공개",
+      "summary": "전작 출시 24일 만에 나왔고 아티피셜 애널리시스 종합 지수 64점으로 2위(1위는 앤트로픽 클로드 페이블 5.2, 64.8점). API 가격은 입력 100만 토큰당 8달러·출력 40달러로 동결, 유료 요금제 사용 한도는 3배.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218363"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "MS 자체 코딩 AI 'MAI 코드 2.1', GPT-6.2 아스트라와 동점",
+      "summary": "코딩 에이전트 지수 53점으로 전작(39점)에서 크게 올랐고, 터미널벤치 성공률은 27%에서 54%로 상승. 작업당 비용은 0.52달러로 GPT-6.2 아스트라(5.12달러)보다 훨씬 낮지만 프로모션 요금 기준이라 확인 필요.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218374"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "오픈AI, 첫 AI 기기 공개 2027년으로 연기",
+      "summary": "포춘 보도로 알려졌고 오픈AI는 연기를 확인했지만 이유는 밝히지 않음. 2025년 5월 조니 아이브의 IO를 65억달러(약 8조7000억원)에 인수한 뒤 첫 하드웨어 일정이 밀림.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218383"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "title": "미국 17개 주 실업보험 시스템 사이버 공격, 메릴랜드 비상사태",
+      "summary": "7개 주 이상이 온라인 서비스를 중단했고, 메릴랜드 주지사가 AI 기반 공격에 대응해 비상사태를 선포(기사는 미국 최초로 설명). 사우스캐롤라이나에서는 약 2400명의 이름·사회보장번호 일부·임금 정보 노출.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218370"
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "type": "hq-ai-news-clipping",
+    "clip": "HQ/clips/2026-12-14.txt"
+  },
+  "theme": "속도 조절",
+  "intro": "오늘 키워드는 '속도 조절'. 매출·데이터센터·칩 수요는 기대를 따라가는지 점검받고, 규제는 AI의 자기 개발 가속 쪽으로 옮겨가는 중",
+  "outro": "정리하면, 오픈AI 매출 둔화(1)와 데이터센터 수요 공백(2)은 같은 '기대 점검' 이야기고, 규제는 수출 통제(4)·저작권(5)·자기 개발 가속(6)으로 갈라져 움직임. 그리고 코딩 에이전트 도입을 검토 중이라면 성능 점수만이 아니라 프로모션이 빠진 실제 작업당 비용으로 비교하는 것을 권장(8)."
+}
