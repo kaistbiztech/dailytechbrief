@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-16",
+  "volumeNumber": 44,
+  "publishedAt": "2026-12-16T06:30:00+09:00",
+  "dayOfWeek": "수",
+  "coverage": {
+    "from": "2026-12-15",
+    "to": "2026-12-16",
+    "label": "12월 15~16일 (지난 24시간)"
+  },
+  "newsItems": [
+    {
+      "order": 1,
+      "title": "엔비디아, 중국 출하 허용 AI칩 일부 공급 중단",
+      "summary": "로이터 보도 기준 미국 수출 규제를 충족하는 칩까지 출하를 멈춤. 중국·홍콩 매출은 직전 분기 110억5000만달러(약 16조원)로 1년 전 29억7000만달러의 3배 이상이라 파급이 클 수 있음. 17일 러트닉 상무장관의 상원 청문회가 변수.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "퍼플렉시티, 기업가치 350억달러(약 47조원)로 투자 유치",
+      "summary": "직전 라운드 대비 75% 오른 가치이며 엔비디아가 상당 규모로 참여함. 매출은 전년 대비 4.5배, 기업 고객 비중 48%, 포춘 100대 기업 중 52곳이 고객. 투자 규모는 비공개.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218484"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "클라우드플레어, 86억달러(약 11조5000억원) AI 컴퓨팅 계약",
+      "summary": "미국 대형 AI 기업(비공개)과 맺은 7년짜리 역대 최대 계약으로, CPU 인프라 79억달러와 클라우드 서비스 7억5000만달러 이상으로 구성. 내년 말까지 설비를 갖추기 위해 23억달러를 추가 투자. 인터넷 인프라 기업도 AI 컴퓨팅 공급자로 올라섬.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218477"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "오픈AI 올트먼·브록먼, 워싱턴서 AI 전담 연방 규제기구 신설 촉구",
+      "summary": "가장 강력한 AI 시스템의 능력 한도를 정하고, 위험을 해결하기 전에는 개발을 이어가지 못하게 하는 기구와 국제 표준 기구를 제안함. 연방 입법이 늦어지면 캘리포니아 같은 주 단위 규제도 지지하겠다는 입장. 개발사가 먼저 규제를 요구하는 흐름.",
+      "sources": [
+        {
+          "name": "전자신문",
+          "url": "https://www.etnews.com/20261216000016"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "영국 CMA, 왓츠앱에 타사 AI 에이전트 허용 명령",
+      "summary": "조사가 진행되는 동안 메타가 제3자 AI 에이전트를 받아들이도록 한 잠정 조치. 인스턴트는 14일 이후 왓츠앱 이용자 서비스를 중단해야 했음. 메타는 비즈니스 API 금지가 모든 AI 어시스턴트에 적용된다는 입장.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "오픈AI·앤트로픽·메타, 러시아군 병력 모집에 AI 악용 적발",
+      "summary": "모스크바 소프트웨어 업체 스칼라 테크놀로지스가 최소 20개국에서 외국인을 모집했고, 9월까지 약 190명이 참여해 61명 이상이 비자 절차를 밟고 15명 이상이 러시아에 도착한 것으로 파악됨. 관련 계정은 차단됨.",
+      "sources": [
+        {
+          "name": "전자신문",
+          "url": "https://www.etnews.com/20261216000018"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "AI 코딩 에이전트 노린 자기복제 웜 'AI-훌루드' 확산",
+      "summary": "Agents.md·Claude.md 같은 에이전트 설정 파일로 퍼져 깃허브 저장소 385곳(50개 계정)에서 확인됨. 어떤 데이터가 실제로 털렸는지는 아직 확인되지 않음. 코딩 에이전트를 쓰는 팀은 저장소의 설정 파일 변경 이력 점검 필요.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "내년 공공 SW·ICT 시장 7조3000억원, AI 사업 1조원 돌파",
+      "summary": "2027년 구매 계획 합계 7조2931억원 중 AI 관련 SW 구축 사업이 1조307억원으로 올해보다 189.8% 늘어남. 신규 SW 구축 예산의 약 40.4%가 AI 사업. 국내 AI 업체에는 공공이 가장 큰 수요처.",
+      "sources": [
+        {
+          "name": "전자신문",
+          "url": "https://www.etnews.com/20261215000443"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "카카오 '톡톡박사' 써보니, 카톡 안에서 KTX 예매·결제·환불 가능",
+      "summary": "정부 '모두의 AI' 사업으로 나온 서비스로 카카오 카나나와 LG AI연구원 엑사원 기반. 약 복용 정보는 루닛과 협력해 제공. 메신저 안에서 일이 끝나는 에이전트형 서비스 경쟁이 시작됨.",
+      "sources": [
+        {
+          "name": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261215150949"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "title": "앤트로픽 보고서, 에이전트 4만3000개가 직원 5300명 규모와 맞먹게 동시 가동",
+      "summary": "10월 기준 에이전트가 하루 6만 건 넘게 권한 승인을 요청한 팀도 있었음. 에이전트를 늘려도 일이 비례해 빨라지지는 않아, 소프트웨어 작업의 팀 확장 계수는 0.69~0.38 수준. 에이전트 수보다 승인·조율 비용 관리가 관건.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "type": "hq-ai-news-clipping",
+    "clip": "HQ/clips/2026-12-16.txt"
+  },
+  "theme": "제동",
+  "intro": "오늘 키워드는 '제동'. 칩 수출부터 에이전트 보안, 규제까지 AI의 속도를 조절하자는 움직임이 곳곳에서 나옴",
+  "outro": "정리하면, 칩 수출 중단(1), 규제기구 요구(4)·왓츠앱 개방 명령(5), 악용 적발(6)·웜 확산(7)까지 AI를 조절하려는 움직임이 같이 나왔고 투자(2, 3)와 공공 수요(8)는 오히려 커짐. 그리고 코딩 에이전트를 쓰는 팀은 저장소의 에이전트 설정 파일(Agents.md 등) 변경 여부부터 점검하는 것을 권장(7)."
+}
