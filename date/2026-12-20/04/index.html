@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>오픈AI, 영상·화면 공유되는 음성 모델 'GPT-라이브 1.2' 출시 — 데일리 테크 브리프 2026.12.20</title>
+<meta name="description" content="오픈AI가 듣고 말하는 동시에 카메라 영상과 공유 화면까지 보면서 먼저 도움을 주는 음성 모델 'GPT-라이브 1.2'를 내놨습니다.">
+<link rel="canonical" href="https://technews.growseoul.com/date/2026-12-20/04/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="오픈AI, 영상·화면 공유되는 음성 모델 'GPT-라이브 1.2' 출시">
+<meta property="og:description" content="오픈AI가 듣고 말하는 동시에 카메라 영상과 공유 화면까지 보면서 먼저 도움을 주는 음성 모델 'GPT-라이브 1.2'를 내놨습니다.">
+<meta property="og:image" content="https://technews.growseoul.com/date/2026-12-20/og.png">
+<meta property="og:url" content="https://technews.growseoul.com/date/2026-12-20/04/">
+<meta property="og:site_name" content="KAIST 경영대학 테크 네트워크 · 데일리 테크 브리프">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="오픈AI, 영상·화면 공유되는 음성 모델 'GPT-라이브 1.2' 출시">
+<meta name="twitter:description" content="오픈AI가 듣고 말하는 동시에 카메라 영상과 공유 화면까지 보면서 먼저 도움을 주는 음성 모델 'GPT-라이브 1.2'를 내놨습니다.">
+<meta name="twitter:image" content="https://technews.growseoul.com/date/2026-12-20/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.min.css">
+<style>
+:root{--bg:#fff;--bg-tint:#f3f1ec;--ink:#0a0a14;--ink-soft:#2d2d3a;--ink-mute:#777783;--rule:#e6e6ea;--rule-soft:#f2f2f5;--kaist-blue:#1f4899;--kaist-blue-deep:#15326b}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--bg);color:var(--ink);font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.brand{border-bottom:1px solid var(--rule);padding:18px 0}
+.brand a{display:flex;align-items:center;justify-content:center;gap:12px}
+.brand img{height:48px;width:auto}
+.brand span{font-size:18px;font-weight:700;letter-spacing:-.015em}
+.mast{background:var(--kaist-blue);color:#fff;padding:16px 0}
+.mast-inner{max-width:760px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;font-weight:600}
+.mast-inner a{opacity:.92}.mast-inner a:hover{opacity:1;text-decoration:underline}
+.mast-inner b{font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-.01em}
+main{max-width:760px;margin:0 auto;padding:36px 24px 24px}
+.num-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.num{font-family:'Inter',sans-serif;font-weight:800;font-size:40px;line-height:1;color:var(--kaist-blue);letter-spacing:-.03em}
+.badge{font-size:12px;font-weight:700;padding:3px 8px;border-radius:3px;border:1px solid var(--rule);color:var(--ink-mute)}
+.badge.ok{border-color:#cfe0d4;color:#2f6b43;background:#f1f8f3}
+.badge.clip{border-color:#f0d9b5;color:#8a5a12;background:#fdf6ea}
+h1{font-size:clamp(24px,4.6vw,32px);line-height:1.3;letter-spacing:-.02em;font-weight:800;margin-bottom:22px}
+.oneline{background:var(--bg-tint);border-left:4px solid var(--kaist-blue);padding:16px 18px;font-size:18px;line-height:1.65;font-weight:600;color:var(--ink);margin-bottom:8px;border-radius:0 4px 4px 0}
+section{margin-top:34px}
+h2{font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--kaist-blue);border-top:3px solid var(--ink);padding-top:12px;margin-bottom:14px}
+section p{font-size:17px;line-height:1.8;color:var(--ink-soft);margin-bottom:12px}
+.why{display:grid;gap:10px}
+.why div{border:1px solid var(--rule);border-radius:4px;padding:14px 16px}
+.why b{display:inline-block;font-size:13px;font-weight:800;color:#fff;background:var(--kaist-blue);border-radius:3px;padding:2px 8px;margin-bottom:6px}
+.why p{margin:0;font-size:16px}
+.gloss{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gloss div{background:var(--rule-soft);border-radius:4px;padding:14px 16px}
+.gloss dt{font-weight:800;font-size:16px;margin-bottom:4px}
+.gloss dd{font-size:15px;line-height:1.65;color:var(--ink-soft)}
+ul.think{list-style:none}
+ul.think li{position:relative;padding:10px 0 10px 26px;border-bottom:1px solid var(--rule);color:var(--ink-soft);line-height:1.7}
+ul.think li::before{content:"?";position:absolute;left:0;top:10px;font-family:'Inter',sans-serif;font-weight:800;color:var(--kaist-blue)}
+.src{display:flex;flex-direction:column;gap:8px}
+.src a{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--kaist-blue);border-radius:4px;padding:12px 14px;color:var(--kaist-blue);font-weight:700;transition:all .15s}
+.src a:hover{background:var(--kaist-blue);color:#fff}
+.src small{display:block;font-weight:500;font-size:13px;opacity:.8;margin-top:2px}
+.notes{margin-top:14px;font-size:14px;color:var(--ink-mute);line-height:1.7}
+.notes li{margin-left:18px}
+.fine{margin-top:18px;font-size:13px;color:var(--ink-mute)}
+nav.pn{max-width:760px;margin:24px auto 0;padding:0 24px 56px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+nav.pn a{border:1px solid var(--rule);border-radius:4px;padding:14px 16px;transition:all .15s;min-height:84px}
+nav.pn a:hover{border-color:var(--kaist-blue);background:var(--rule-soft)}
+nav.pn small{display:block;font-size:12px;font-weight:700;color:var(--kaist-blue);margin-bottom:4px}
+nav.pn span{font-size:15px;font-weight:600;line-height:1.4}
+nav.pn .next{text-align:right}
+nav.pn .back{grid-column:1/-1;text-align:center;background:var(--kaist-blue);color:#fff;border-color:var(--kaist-blue);min-height:0;font-weight:700}
+nav.pn .back:hover{background:var(--kaist-blue-deep);color:#fff}
+nav.pn .empty{visibility:hidden}
+@media (max-width:640px){
+  html,body{font-size:16px}
+  .brand img{height:38px}.brand span{font-size:15px}
+  main{padding:26px 18px 16px}
+  .num{font-size:32px}
+  .oneline{font-size:16.5px}
+  section p{font-size:16px}
+  .gloss{grid-template-columns:1fr}
+  nav.pn{padding:0 18px 40px}
+  nav.pn a{min-height:0}
+  nav.pn .empty{display:none}
+  nav.pn{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="brand"><a href="/"><img src="/KCB_Logo.png" alt="KAIST College of Business"><span>KAIST 경영대학 테크 네트워크</span></a></header>
+<div class="mast"><div class="mast-inner">
+  <a href="/date/2026-12-20/">← 데일리 테크 브리프 2026.12.20 일요일</a>
+  <b>04 / 10</b>
+</div></div>
+<main>
+  <div class="num-row"><div class="num">04</div><span class="badge ok">원문 확인 후 작성</span></div>
+  <h1>오픈AI, 영상·화면 공유되는 음성 모델 'GPT-라이브 1.2' 출시</h1>
+  <p class="oneline">오픈AI가 듣고 말하는 동시에 카메라 영상과 공유 화면까지 보면서 먼저 도움을 주는 음성 모델 'GPT-라이브 1.2'를 내놨습니다.</p>
+
+  <section><h2>무슨 일인가</h2><p>오픈AI는 18일(현지시간) 실시간 영상과 화면 공유를 지원하는 음성 모델 'GPT-라이브 1.2'를 출시했습니다. 듣는 동시에 말할 수 있는 '전이중' 기술을 영상으로 넓혀, 사용자의 말과 카메라·공유 화면 영상을 계속 처리하면서 언제 끼어들지 스스로 판단합니다.</p><p>예를 들어 가구 조립 과정을 보여 주면 다음 단계를 안내하고, 요가 자세가 흐트러지면 바로 알려 주며, 식당 메뉴를 스크롤할 때 채식 메뉴가 나오면 알려 달라고 할 수도 있습니다. 복잡한 추론은 상위 모델에 맡기면서 대화를 이어 갈 수 있고, 목소리 15종이 추가됐습니다.</p><p>플러스·프로·비즈니스·엔터프라이즈 사용자의 기본 음성 모델이 됐고, API로도 제공됩니다. 실시간 영상·화면 공유는 iOS·안드로이드 챗GPT 앱에서 쓸 수 있으며, 무료·고(Go) 요금제에는 영상 기능을 뺀 경량 모델 'GPT-라이브 1.2 퀴프'가 제공됩니다.</p></section>
+  <section><h2>배경 — 왜 지금</h2><p>오픈AI는 2024년 12월 챗GPT에 실시간 영상·화면 공유를 처음 넣었고, 올해 7월 'GPT-라이브 1', 10월 한국어 등 다국어 발음을 개선한 '1.1'을 냈습니다. GPT-라이브 도입 뒤 음성 기능 사용량이 두 배 가까이 늘어, 11일 기존 음성 모드를 종료하고 GPT-라이브로 통합했습니다.</p><p>구글은 16일 첫 전이중 모델 '제미나이 라이브 듀플렉스 1'을, 메타는 17일 '뮤즈 리얼타임 보이스' API를 공개했습니다. 앤트로픽도 클로드 코드에 실시간 음성 대화를 넣고 음성으로 글을 쓰는 '퀵 라이트'를 내놓는 등 실시간 AI 비서 경쟁이 거세지고 있습니다.</p></section>
+  <section><h2>왜 중요한가</h2><div class="why"><div><b>산업</b><p>구글·메타·오픈AI가 사흘 사이에 실시간 음성·영상 모델을 잇달아 내면서, 'AI 비서'의 경쟁 기준이 텍스트 답변에서 상황을 보고 먼저 말을 거는 능력으로 옮겨 가고 있습니다.</p></div><div><b>일</b><p>화면 공유를 하며 음성으로 묻는 방식은 소프트웨어 사용 교육, 현장 점검, 원격 지원 같은 업무에 쓰일 수 있습니다. 다만 업무 화면을 공유할 때 보안 정책을 먼저 확인해야 합니다.</p></div><div><b>생활</b><p>요리·운동·조립처럼 손이 바쁜 일을 할 때 휴대폰 카메라만 켜 두면 AI가 옆에서 코치처럼 도와주는 쓰임이 늘어날 수 있습니다. 무료 요금제에는 영상 기능이 빠져 있다는 점은 참고할 만합니다.</p></div></div></section>
+  <section><h2>어려운 말 풀이</h2><dl class="gloss"><div><dt>전이중(Full-Duplex)</dt><dd>전화 통화처럼 듣기와 말하기를 동시에 할 수 있는 방식입니다. 상대 말이 끝나길 기다리지 않아도 됩니다.</dd></div><div><dt>API</dt><dd>다른 프로그램이 이 AI 기능을 가져다 쓸 수 있도록 열어 둔 연결 통로입니다.</dd></div><div><dt>경량 모델</dt><dd>기능 일부를 빼거나 크기를 줄여 더 싸고 빠르게 돌아가도록 만든 모델입니다.</dd></div></dl></section>
+  <section><h2>더 생각해 볼 점</h2><ul class="think"><li>AI가 묻지 않아도 먼저 말을 거는 기능은 편리함과 방해 사이에서 어디까지가 적당할까요?</li><li>카메라와 화면을 계속 AI에 보여 주는 방식에서 개인정보는 어떻게 보호돼야 할까요?</li></ul></section>
+  <section><h2>원문 · 출처</h2><div class="src"><a href="https://aitimes.com/news/articleView.html?idxno=218637" target="_blank" rel="noopener"><span>AI타임스 원문 보기<small>2026.12.19 · 오픈AI 공식 블로그·X 계정 인용</small></span><span>↗</span></a></div><p class="fine">이 페이지는 아래 원문을 직접 읽고, 원문에 근거가 있는 사실만으로 썼습니다. 원화는 기사에 적힌 환산값을 우선 쓰고, 없으면 1달러≈1,340원으로 어림했습니다.</p></section>
+</main>
+<nav class="pn">
+  <a class="prev" href="/date/2026-12-20/03/"><small>← 이전 기사 · 03</small><span>오픈AI·앤트로픽 전 연구원들 &quot;안전성 검증은 출시를 위한 절차&quot;</span></a>
+  <a class="next" href="/date/2026-12-20/05/"><small>다음 기사 → · 05</small><span>MS, 양자내성암호 전환 목표를 2029년에서 2027년 말로 앞당김</span></a>
+  <a class="back" href="/date/2026-12-20/#news-4">2026.12.20 호 전체 보기</a>
+</nav>
+</body>
+</html>

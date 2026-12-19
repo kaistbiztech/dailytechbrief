@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-20",
+  "volumeNumber": 48,
+  "publishedAt": "2026-12-20T06:30:00+09:00",
+  "dayOfWeek": "일",
+  "coverage": {
+    "from": "2026-12-19",
+    "to": "2026-12-20",
+    "label": "12월 19~20일 (지난 24시간)"
+  },
+  "newsItems": [
+    {
+      "order": 1,
+      "title": "앤트로픽, 상장 한 달 만에 시총 2조달러 돌파",
+      "summary": "18일(현지시간) 주가가 12.78% 올라 155.07달러로 사상 최고치를 기록, 시총 2조700억달러(약 2780조원). 21일 나스닥100 편입 예정이며 JP모건은 약 127억달러(약 17조원)의 매수 수요를 추산함. 공모가 83달러가 깨졌던 상장 초반과 정반대 흐름.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218639"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "앤트로픽, 차기 오퍼스부터 외부용 클로드의 LLM 사전학습 연구 차단",
+      "summary": "사전학습 데이터·토크나이저·모델 구조·스케일링 연구가 대상이며 스타트업·대학·개인에게도 적용됨. 자체 연구용 내부 모델은 제외돼 머스크, 허깅페이스 CEO 등이 비판. 대규모 사전학습은 최소 6주 연기. 안전 조치인지 경쟁 견제인지가 쟁점.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218649"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 출시를 위한 절차\"",
+      "summary": "미국 4개 주 법무장관이 고위험 AI 개발 중단과 독립 검증을 요구하며 낸 소송에서 선서 진술서가 공개됨. 전 앤트로픽 안전 연구 책임자 므리낭크 샤르마 등이 안전 기준 완화를 주장했고, 앤트로픽은 소송에 반대, 오픈AI는 논평 거부. 안전 공시가 법정 증거로 쓰이기 시작함.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218648"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "오픈AI, 영상·화면 공유되는 음성 모델 'GPT-라이브 1.2' 출시",
+      "summary": "18일 공개, iOS·안드로이드 챗GPT 앱에서 실시간 영상과 화면 공유 가능. 무료·고 요금제에는 영상 기능을 뺀 경량 모델 제공, 목소리 15종 추가. 구글이 16일 제미나이 라이브 듀플렉스 1을 낸 지 이틀 만이라 실시간 AI 비서 경쟁이 본격화됨.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://aitimes.com/news/articleView.html?idxno=218637"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "MS, 양자내성암호 전환 목표를 2029년에서 2027년 말로 앞당김",
+      "summary": "오픈AI·앤트로픽이 미공개 모델을 테스트하다 인터넷 암호의 수학적 취약점을 발견해 미국 정부에 보고한 것이 계기. 클라우드플레어(2027년), AWS(내년 말 인증서 발급)도 일정 단축. MS는 1월 말 세부 계획 공개 예정이라 보안·인프라 담당은 일정 점검 필요.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218646"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "GPT-6.3 아스트라, 크로스컷 파쇄 문서 20분 만에 복원",
+      "summary": "스탠퍼드대 학생이 공개한 영상이 이틀 만에 조회수 5100만회 돌파. 109페이지 분량 파쇄 문서 실험에서 FBI는 조각의 24.7%, 아스트라는 89.7%를 맞췄다고 함. 종이 파쇄에 기대던 문서 보안 가정을 다시 봐야 할 수준.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218644"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "머스크, 그록 4.8 다음 주 출시…루프 트랜스포머 적용 4.9는 3~4주 뒤",
+      "summary": "그록 4.9는 1조8000억 매개변수로 4.8(1조7000억)에서 약 6% 증가에 그침. 24일부터 3조6000억 매개변수 차세대 모델 학습을 시작한다고 밝힘. 그록 4.8 규모는 당초 예고(2조5000억)보다 32% 줄어든 것으로 보도됨.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218647"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "FAA 내부고발자 \"AI 도입 서두르다 관제사들 혼란\"",
+      "summary": "관제사 마이클 레젠트가 의회에 낸 문건에서, 올가을 AI 도구 'SMART'의 권고가 현장 전문가 판단과 충돌한 사례가 있었다고 주장. FAA 청장은 AI가 일부 관제 업무를 맡는 체제를 추진 중. 11월 전국 지상 정지 사태는 AI와 무관하다는 입장.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "EFF \"구글, 모든 이용자가 검색 AI 끌 수 있게 하라\"",
+      "summary": "구글이 10억달러 규모 FTC 합의에 따라 학교에는 AI를 끄고도 검색을 쓰게 해주겠다고 한 것을 전체로 확대하라는 요구. EFF는 구글·빙의 AI 요약을 막는 무료 확장 프로그램 'Just the Links'도 출시. AI 요약을 끄는 선택권이 이슈가 됨.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "title": "미 상원, 엔비디아 이사회에 내년 1월 공개 증언 요구",
+      "summary": "상원 은행위 팀 스콧 위원장과 엘리자베스 워런 간사가 이사회 의장 하비 존스 등에게 칩 밀반출 의혹 관련 증언을 요청, 거부하면 소환장 발부 예고. 증인에 엔비디아 법무책임자와 미 상무부 차관 제프리 케슬러도 포함. 수출통제 책임이 고객 검증 문제로 번지는 중.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year"
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "type": "hq-ai-news-clipping",
+    "clip": "HQ/clips/2026-12-20.txt"
+  },
+  "theme": "속도 조절",
+  "intro": "오늘 키워드는 '속도 조절'. 앤트로픽의 연구 제한과 안전 검증 논란, 양자내성암호 일정 단축까지 AI가 빨라진 만큼 브레이크 얘기가 커지고 있음",
+  "outro": "정리하면, 앤트로픽의 연구 제한과 안전 검증 논란(2, 3), 오픈AI·그록의 모델 경쟁(4, 7), 보안·사고 우려(5, 6, 8)가 한꺼번에 나온 하루. 그리고 문서 파쇄와 암호 방식처럼 AI가 뚫을 수 있는 보안 가정부터 점검해 보는 것을 권장(5, 6)."
+}
