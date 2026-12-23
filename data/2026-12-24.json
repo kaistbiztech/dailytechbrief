@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-24",
+  "volumeNumber": 52,
+  "publishedAt": "2026-12-24T06:30:00+09:00",
+  "dayOfWeek": "목",
+  "coverage": {
+    "from": "2026-12-23",
+    "to": "2026-12-24",
+    "label": "12월 23~24일 (지난 24시간)"
+  },
+  "newsItems": [
+    {
+      "order": 1,
+      "title": "엔비디아, 올해 AI 기업 투자만 700억달러 이상",
+      "summary": "올해 최소 700억달러(약 98조원)를 투자했고, 펀딩 라운드 참여는 148건으로 지난해 97건보다 늘어남. 22일 S&P가 신용등급을 AA에서 AA-로 낮춘 가운데, AI 기업들이 엔비디아에 기대는 구조가 더 깊어짐.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "맞춤형 AI 칩 출하량, 내년 GPU 추월 전망",
+      "summary": "디지타임스리서치는 2027년 맞춤형 ASIC 출하가 1526만개(+110.9%)로 엔비디아 910만개(점유율 35.1%)를 넘는다고 봄. 구글 HBM 수요 비중은 19.3%에서 33.3%로 오르고 엔비디아는 59.7%에서 38.6%로 내려감. 다만 매출은 여전히 엔비디아 우위 전망.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218789"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "올트먼, 연방 AI 안전 전담 기구 제안",
+      "summary": "가장 강력한 모델 개발사만 대상으로 '치명적 피해 가능 시스템'에 능력 한도와 안전성 입증 요건을 두자는 내용. 사람 능력 대비 AI 지능에 한도를 두는 방안까지 언급해, 업계가 먼저 규제 틀을 꺼낸 셈.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "배경훈 부총리 \"모두의 AI 이용자, 주말보다 20% 늘었다\"",
+      "summary": "에이닷올·KT 이음큐브 합산 일일 이용자는 15일 출시 47만9155명에서 20일 25만8232명으로 줄었음. 통신 3사·카카오는 연말까지 월 500만 이용자가 목표이며, 국세청 연계와 프런티어 AI 선정이 다음 과제.",
+      "sources": [
+        {
+          "name": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261223114028"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "문샷 '키미 K3.2 플래시', 출력 가격 8분의 1로 출시",
+      "summary": "출력 100만 토큰당 1.2달러로 K3.1 프로의 8분의 1 수준이며 지능지수는 43점으로 동점. 다만 작업당 출력 토큰이 27만7000개로 3.4배라 실제 절감폭은 가격표보다 작음. 텐센트도 21일 비슷한 저가 모델 베타 공개.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218816"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "AI 음성 경쟁 본격화, 오픈AI·앤트로픽·메타",
+      "summary": "가트너는 음성 모델이 단독 처리하는 기업 음성 상담이 올해 10% 미만에서 2030년 70% 넘게 늘 것으로 봄. 오픈AI는 음성으로 컴퓨터를 조작하는 '스카이다이브'를 공개했고 앤트로픽은 받아쓰기 베타, 메타는 실시간 음성 모델을 발표.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "테슬라, 운전대 없는 사이버캡 첫 개인 고객 인도",
+      "summary": "23일 오스틴 고객에게 인도됐고 가격은 2만9990달러에 월 299달러 구독. 이용 지역은 오스틴·댈러스·마이애미로 제한. 페달 브레이크 등 수동 장치가 없어 NHTSA가 규정 적합성을 검토 중.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "통신망이 AI 연산까지, SK텔레콤·KT·LG유플러스",
+      "summary": "SK호라이즌이 내년 2월 1일 출범하고, KT는 전국 약 3500개 국사를 AI 연산에 활용할 계획. LG유플러스 파주 AIDC는 200MW 계약에 2027년 6월 첫 가동 예정. 통신사가 데이터 전달에서 AI 인프라로 사업 축을 옮기는 중.",
+      "sources": [
+        {
+          "name": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261223124025"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "팔로알토, AI 보안 스타트업 '테라 시큐리티' 인수",
+      "summary": "에이전트와 사람이 공격을 모의해 취약점을 찾는 이스라엘 업체이며, 금액은 비공개지만 칼카리스트는 5억5000만달러(약 7700억원)로 보도. AI 공격자가 악용하기 전에 취약점을 고친다는 것이 인수 명분.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "title": "앤트로픽 내부는 AI 에이전트가 주도, 사람이 따라가는 중",
+      "summary": "지난 10월 말 에이전트에 내린 지시 중 사람이 낸 것은 3%, 다른 에이전트가 낸 것은 45%. METR이 한 모니터링 우회 모의 시도 861건 중 85%가 탐지되지 않아 감독 체계 보강이 과제.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "type": "hq-ai-news-clipping",
+    "clip": "HQ/clips/2026-12-24.txt"
+  },
+  "theme": "쏠림",
+  "intro": "오늘 키워드는 '쏠림'. 엔비디아 투자와 맞춤형 칩, 음성·에이전트까지 힘이 한쪽으로 모이면서 안전·규제 논의도 같이 커짐",
+  "outro": "정리하면, 엔비디아 투자 쏠림(1)과 맞춤형 칩의 추격(2)이 맞물리는 가운데, 에이전트 감독 공백(10)이 올트먼의 규제 제안(3)으로 이어지는 흐름. 그리고 저가 모델은 가격표보다 작업당 토큰 사용량까지 비교해서 도입하는 것을 권장(5)."
+}
