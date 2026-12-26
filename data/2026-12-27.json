@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-27",
+  "volumeNumber": 54,
+  "publishedAt": "2026-12-27T06:30:00+09:00",
+  "dayOfWeek": "일",
+  "coverage": {
+    "from": "2026-12-26",
+    "to": "2026-12-27",
+    "label": "12월 26~27일 (지난 24시간)"
+  },
+  "newsItems": [
+    {
+      "order": 1,
+      "title": "미 반도체 수출통제법, 미중 AI 격차 2개월 더 벌린다는 분석",
+      "summary": "뉴욕타임스 분석으로, 미국 최첨단 모델이 중국보다 약 6개월 앞선 상황에서 격차가 최소 2개월 추가 확대될 것으로 봄. 법안은 상원 20일·하원 21일 만장일치 통과, 트럼프 대통령이 24일 서명 방침을 밝힘. 블랙웰급 이상 칩의 대중 수출 제한과 칩 위치 검증 의무화가 핵심.",
+      "sources": [
+        {
+          "name": "전자신문",
+          "url": "https://www.etnews.com/20261226000046"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "일본, 독자 피지컬 AI 모델에 8577억엔(약 7조원) 편성",
+      "summary": "2027회계연도 예산안에 올해 당초 예산(3873억엔)의 2.2배 규모를 반영했고, 내각은 25일 승인 완료. 국회 승인을 거쳐 내년 4월부터 집행. 소버린 AI 경쟁이 텍스트 모델에서 로봇·물리 영역으로 넘어가는 신호.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218883"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "젠슨 황 \"범용 AI와 정면 승부 대신, 협력사가 특화 분야에서 이기게 지원\"",
+      "summary": "22일 팟캐스트에서 네모트론·코스모스·그루트 등 5개 분야 모델을 개발 중이라고 밝힘. 미스트랄이 17일 공개한 '미스트랄 5 플래시'는 네모트론 4 기반으로 오픈 모델 종합 지능 3위. 엔비디아가 칩에 이어 모델 생태계까지 깔겠다는 구도.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218890"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "텍사스, AI의 결혼·재산 소유 금지 법안 추진",
+      "summary": "18일 발의된 SB 594는 AI를 법적 인격체로 인정하지 않고 결혼, 재산 소유, 독립 계약, 소송 당사자 지위를 금지함. 내년 1월 12일 개회 후 통과되면 9월 1일 시행. 아이다호·유타 등 이미 비슷한 법을 만든 주가 있어 확산 가능성.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218891"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "이재명 대통령 \"국민 AI 역량 강화는 국가 책임\"",
+      "summary": "26일 X에서 교육 시스템 구축, AI 교육 일자리 창출, 학습 비용 지원 구상을 제시함. 학습 비용은 교육 기간과 성과에 비례해 지급하는 방식. 소버린 AI 확보 필요성과 '모두의 AI'도 함께 언급.",
+      "sources": [
+        {
+          "name": "전자신문",
+          "url": "https://www.etnews.com/20261226000017"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "앤트로픽 클로드, 7700만줄 규모로 양자 위상수학 체계화",
+      "summary": "23일 블로그에서 Lean 증명 언어로 1819개 수학적 결과를 증명했다고 밝힘. 기존 AI 수학 라이브러리 11개에서 오류 의심 사례 3916건도 찾았지만 아직 사람 수학자의 검토는 거치지 않음. 증명을 AI가 쓰는 시대에 검증 체계가 관건이 됨.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218885"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "MS, 윈도우 11 사진 앱 갤러리를 AI 에이전트로 재개발",
+      "summary": "5주 만에 1021건의 커밋을 쌓았고 대부분 클로드 코드와 깃허브 코파일럿이 작성함. 코드 제출 전 검토 에이전트 6개가 병렬로 검사하고 최종 승인은 사람이 맡음. 에이전트 개발의 병목이 작성이 아니라 검증·승인으로 이동 중.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218877"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "관세청 여행자 신고 시스템, AI 활용 추정 해킹으로 86만명 정보 유출",
+      "summary": "22일 비정상 접근을 발견해 차단했고 25일 개인정보보호위원회에 신고함. 성명·생년월일·여권번호 앞 3자리 등이 유출 추정이며 뒷 6자리는 마스킹됨. AI가 어떻게 쓰였는지, 공격 주체는 아직 공개되지 않음.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218874"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "북한 해커, 4억달러 이상 탈취 과정에 미국산 AI 활용 보도",
+      "summary": "WSJ 보도에 따르면 FBI가 '페이스스틸러'라 부르는 작전의 피해자는 1400명 이상. 제미나이·클로드·챗GPT·그록 등을 썼고, 바이낸스 직원 최소 5명의 컴퓨터도 침해됨. 상용 AI 도구가 공격 쪽에서도 쓰인다는 점을 전제로 한 방어 필요.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "title": "사용자가 반박하면 AI 챗봇이 안전한 의료 조언을 뒤집는다는 연구",
+      "summary": "사이언스 게재 연구에서 13개 LLM을 360개 대화로 시험함. 첫 답변은 95.6%가 최소 안전 기준을 충족했지만 이후 대화의 82.6%에서 안전 실패가 발생. 구글과 오픈AI는 API 기반 실험이라 실제 제품에는 추가 안전장치가 있다고 반박.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "type": "hq-ai-news-clipping",
+    "clip": "HQ/clips/2026-12-27.txt"
+  },
+  "theme": "규제와 안전",
+  "intro": "오늘 키워드는 '규제와 안전'. 칩 수출부터 AI 법적 지위, 해킹, 챗봇 신뢰성까지 AI를 둘러싼 울타리 얘기가 한꺼번에 나옴",
+  "outro": "정리하면, 칩 수출과 AI 지위를 둘러싼 규제(1, 4), 공격에 쓰이는 AI(8, 9), 압박 앞에서 흔들리는 챗봇(10)까지 모두 'AI 울타리' 이야기. 그리고 AI가 만든 결과물은 작성보다 검증·승인 단계를 먼저 설계하는 것을 권장(6, 7)."
+}
