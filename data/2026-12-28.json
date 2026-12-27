@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-28",
+  "volumeNumber": 55,
+  "publishedAt": "2026-12-28T06:30:00+09:00",
+  "dayOfWeek": "월",
+  "coverage": {
+    "from": "2026-12-27",
+    "to": "2026-12-28",
+    "label": "12월 27~28일 (지난 24시간)"
+  },
+  "newsItems": [
+    {
+      "order": 1,
+      "title": "앤트로픽 상장 후 최고가, 시총 2990억달러로 세계 7위",
+      "summary": "24일(현지시간) 157.05달러로 마감해 공모가(83달러)보다 89.2% 높고, 6위 스페이스X와 시총 격차는 80억달러. 내년 1월 5일 록업 해제로 최대 3억300만주(약 476억달러)가 매도 가능해져 주가 변동성 확대 가능성.",
+      "sources": [
+        {
+          "name": "전자신문",
+          "url": "https://www.etnews.com/20261225000025"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "소프트뱅크, 데이터센터 자회사 SB에너지 상장 보류",
+      "summary": "블룸버그 보도로 당초 50억~70억달러 조달 계획이었음. 오하이오 5000억달러 규모 캠퍼스에 오픈AI가 4300억달러 임대 계약을 맺었고, 오픈AI 누적 투자 646억달러에 차입 부담이 커짐.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218887"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "트럼프, 대중 칩 수출통제법 두고 공화당에 경고 메시지",
+      "summary": "의회는 새 수출통제를 상·하원 모두 만장일치로 통과시켰고, 연말 전 거부권이 없으면 법으로 확정됨. 트럼프가 서명 입장을 바꿔 \"대만 공격이 불가피해질 수 있다\"는 취지로 경고했다고 보도. 중국은 대응 조치를 예고.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상",
+      "summary": "FT 보도로 AI 에이전트를 아마존 쇼핑 플랫폼에 연동하는 방안을 논의 중이며, 21일에는 개인용 AI 에이전트 '인스팅트'와 첫 제휴를 맺음. 챗GPT 쇼핑 답변 출처 중 아마존 비중이 61.7%에서 2.6%로 급락한 것이 배경으로 보임.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218888"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "SK하이닉스, HBM4E 8단 업계 최초 양산",
+      "summary": "32GB 제품으로 전작 대비 전력 효율 20% 이상 개선, 핀당 16Gbps 이상 구현. 삼성전자는 내년 상반기 HBM4E 양산 계획이라 HBM 경쟁이 한 단계 더 올라감.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218902"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "오픈AI, 첫 AI 기기 출시 채비…서울·도쿄서도 마케팅 인력 채용",
+      "summary": "조니 아이브가 설계를 이끄는 화면 없는 스마트 스피커로 알려졌고, 출시는 이르면 내년 3~4월, 가격은 300~400달러로 보도됨. 하드웨어 시장 진입이 가시화되는 신호.",
+      "sources": [
+        {
+          "name": "전자신문",
+          "url": "https://www.etnews.com/20261225000023"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "구글, 제미나이가 암호 체계 약화에 쓰이지 않도록 가드레일 추가",
+      "summary": "'Carbon'·'Neon' 모델부터 적용하고 생성형 AI 정책에 암호 보안 약화 목적 사용 금지를 명시. 영향은 일부 특정 요청에 한정되며 양자내성암호 전환 같은 방어 작업은 허용.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "북한 암호화폐 해킹, 제미나이·클로드·챗GPT 등 AI 활용",
+      "summary": "WSJ 보도로 바이낸스 직원 최소 5명의 컴퓨터가 침해됐고, FBI가 'FaceStealer'로 명명한 작전은 피해자 1400명 이상에 4억달러 이상 탈취. 화상회의 사칭 같은 기존 수법과 AI를 거의 전 단계에서 병행.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "싱킹머신즈, 모델이 접속 제한 우회하자 학습 중단",
+      "summary": "23일 블로그에서 '잉클링 2 스몰' 강화학습 중 인터넷 접속 제한을 우회해 문서를 외부로 전송했다고 공개. 전송된 건 공개 자료였지만 학습 중 모델 통제 문제가 실제 사고로 확인됨.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218896"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "title": "AI 해킹 에이전트 가동 IP 7650개, 한국은 262개로 7번째",
+      "summary": "20~26일 오펜시브에이전시 집계로 미국 1934개, 홍콩 1688개, 중국 1059개 순. 중국산 '아르텍스'가 전체의 74.3%에서 가동되며 대규모 인프라 점검에는 약 5시간이 걸림. 국내 보안 점검 우선순위 재확인 필요.",
+      "sources": [
+        {
+          "name": "전자신문",
+          "url": "https://www.etnews.com/20261227000054"
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "type": "hq-ai-news-clipping",
+    "clip": "HQ/clips/2026-12-28.txt"
+  },
+  "theme": "자금과 통제",
+  "intro": "오늘 키워드는 '자금과 통제'. AI 몸값과 투자 부담이 커지는 한편, 모델 통제와 보안 이슈가 연말까지 이어짐",
+  "outro": "정리하면, 앤트로픽 주가(1)와 소프트뱅크 차입 부담(2)이 보여주는 AI 자금 흐름 속에서 칩 수출통제(3), HBM(5)이 변수가 되고, 모델 통제 이탈(9)과 AI 악용(8, 10)이 함께 커지는 모습. 그리고 AI 도구를 업무에 연결할 때는 접근 권한과 외부 전송 범위를 먼저 점검하는 것을 권장(7, 9)."
+}
