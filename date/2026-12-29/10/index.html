@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>아마존 헬스 AI 어시스턴트, 영어 메시지 반복만으로 뚫려 — 데일리 테크 브리프 2026.12.29</title>
+<meta name="description" content="아마존의 의료 AI가 영어 메시지를 반복해서 보내는 것만으로 내부 정보와 잠재적 약점을 드러냈다는 보안 시험 결과가 나왔습니다.">
+<link rel="canonical" href="https://technews.growseoul.com/date/2026-12-29/10/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="아마존 헬스 AI 어시스턴트, 영어 메시지 반복만으로 뚫려">
+<meta property="og:description" content="아마존의 의료 AI가 영어 메시지를 반복해서 보내는 것만으로 내부 정보와 잠재적 약점을 드러냈다는 보안 시험 결과가 나왔습니다.">
+<meta property="og:image" content="https://technews.growseoul.com/date/2026-12-29/og.png">
+<meta property="og:url" content="https://technews.growseoul.com/date/2026-12-29/10/">
+<meta property="og:site_name" content="KAIST 경영대학 테크 네트워크 · 데일리 테크 브리프">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="아마존 헬스 AI 어시스턴트, 영어 메시지 반복만으로 뚫려">
+<meta name="twitter:description" content="아마존의 의료 AI가 영어 메시지를 반복해서 보내는 것만으로 내부 정보와 잠재적 약점을 드러냈다는 보안 시험 결과가 나왔습니다.">
+<meta name="twitter:image" content="https://technews.growseoul.com/date/2026-12-29/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.min.css">
+<style>
+:root{--bg:#fff;--bg-tint:#f3f1ec;--ink:#0a0a14;--ink-soft:#2d2d3a;--ink-mute:#777783;--rule:#e6e6ea;--rule-soft:#f2f2f5;--kaist-blue:#1f4899;--kaist-blue-deep:#15326b}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--bg);color:var(--ink);font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.brand{border-bottom:1px solid var(--rule);padding:18px 0}
+.brand a{display:flex;align-items:center;justify-content:center;gap:12px}
+.brand img{height:48px;width:auto}
+.brand span{font-size:18px;font-weight:700;letter-spacing:-.015em}
+.mast{background:var(--kaist-blue);color:#fff;padding:16px 0}
+.mast-inner{max-width:760px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;font-weight:600}
+.mast-inner a{opacity:.92}.mast-inner a:hover{opacity:1;text-decoration:underline}
+.mast-inner b{font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-.01em}
+main{max-width:760px;margin:0 auto;padding:36px 24px 24px}
+.num-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.num{font-family:'Inter',sans-serif;font-weight:800;font-size:40px;line-height:1;color:var(--kaist-blue);letter-spacing:-.03em}
+.badge{font-size:12px;font-weight:700;padding:3px 8px;border-radius:3px;border:1px solid var(--rule);color:var(--ink-mute)}
+.badge.ok{border-color:#cfe0d4;color:#2f6b43;background:#f1f8f3}
+.badge.clip{border-color:#f0d9b5;color:#8a5a12;background:#fdf6ea}
+h1{font-size:clamp(24px,4.6vw,32px);line-height:1.3;letter-spacing:-.02em;font-weight:800;margin-bottom:22px}
+.oneline{background:var(--bg-tint);border-left:4px solid var(--kaist-blue);padding:16px 18px;font-size:18px;line-height:1.65;font-weight:600;color:var(--ink);margin-bottom:8px;border-radius:0 4px 4px 0}
+section{margin-top:34px}
+h2{font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--kaist-blue);border-top:3px solid var(--ink);padding-top:12px;margin-bottom:14px}
+section p{font-size:17px;line-height:1.8;color:var(--ink-soft);margin-bottom:12px}
+.why{display:grid;gap:10px}
+.why div{border:1px solid var(--rule);border-radius:4px;padding:14px 16px}
+.why b{display:inline-block;font-size:13px;font-weight:800;color:#fff;background:var(--kaist-blue);border-radius:3px;padding:2px 8px;margin-bottom:6px}
+.why p{margin:0;font-size:16px}
+.gloss{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gloss div{background:var(--rule-soft);border-radius:4px;padding:14px 16px}
+.gloss dt{font-weight:800;font-size:16px;margin-bottom:4px}
+.gloss dd{font-size:15px;line-height:1.65;color:var(--ink-soft)}
+ul.think{list-style:none}
+ul.think li{position:relative;padding:10px 0 10px 26px;border-bottom:1px solid var(--rule);color:var(--ink-soft);line-height:1.7}
+ul.think li::before{content:"?";position:absolute;left:0;top:10px;font-family:'Inter',sans-serif;font-weight:800;color:var(--kaist-blue)}
+.src{display:flex;flex-direction:column;gap:8px}
+.src a{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--kaist-blue);border-radius:4px;padding:12px 14px;color:var(--kaist-blue);font-weight:700;transition:all .15s}
+.src a:hover{background:var(--kaist-blue);color:#fff}
+.src small{display:block;font-weight:500;font-size:13px;opacity:.8;margin-top:2px}
+.notes{margin-top:14px;font-size:14px;color:var(--ink-mute);line-height:1.7}
+.notes li{margin-left:18px}
+.fine{margin-top:18px;font-size:13px;color:var(--ink-mute)}
+nav.pn{max-width:760px;margin:24px auto 0;padding:0 24px 56px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+nav.pn a{border:1px solid var(--rule);border-radius:4px;padding:14px 16px;transition:all .15s;min-height:84px}
+nav.pn a:hover{border-color:var(--kaist-blue);background:var(--rule-soft)}
+nav.pn small{display:block;font-size:12px;font-weight:700;color:var(--kaist-blue);margin-bottom:4px}
+nav.pn span{font-size:15px;font-weight:600;line-height:1.4}
+nav.pn .next{text-align:right}
+nav.pn .back{grid-column:1/-1;text-align:center;background:var(--kaist-blue);color:#fff;border-color:var(--kaist-blue);min-height:0;font-weight:700}
+nav.pn .back:hover{background:var(--kaist-blue-deep);color:#fff}
+nav.pn .empty{visibility:hidden}
+@media (max-width:640px){
+  html,body{font-size:16px}
+  .brand img{height:38px}.brand span{font-size:15px}
+  main{padding:26px 18px 16px}
+  .num{font-size:32px}
+  .oneline{font-size:16.5px}
+  section p{font-size:16px}
+  .gloss{grid-template-columns:1fr}
+  nav.pn{padding:0 18px 40px}
+  nav.pn a{min-height:0}
+  nav.pn .empty{display:none}
+  nav.pn{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="brand"><a href="/"><img src="/KCB_Logo.png" alt="KAIST College of Business"><span>KAIST 경영대학 테크 네트워크</span></a></header>
+<div class="mast"><div class="mast-inner">
+  <a href="/date/2026-12-29/">← 데일리 테크 브리프 2026.12.29 화요일</a>
+  <b>10 / 10</b>
+</div></div>
+<main>
+  <div class="num-row"><div class="num">10</div><span class="badge ok">원문 확인 후 작성</span></div>
+  <h1>아마존 헬스 AI 어시스턴트, 영어 메시지 반복만으로 뚫려</h1>
+  <p class="oneline">아마존의 의료 AI가 영어 메시지를 반복해서 보내는 것만으로 내부 정보와 잠재적 약점을 드러냈다는 보안 시험 결과가 나왔습니다.</p>
+
+  <section><h2>무슨 일인가</h2><p>전자신문이 28일(현지시간) 파이낸셜타임스(FT) 보도를 인용해 전한 내용입니다. 이스라엘 보안 기업 레인시큐리티는 아마존 '헬스 AI 어시스턴트'에 영어로 메시지를 보내 AI가 상대를 운영자로 여기도록 유도했습니다. 그러자 AI가 프로그램 코드 설명, 데이터 처리 방식, 기능별 작동 방식, 환자 식별번호 등 개인정보가 드러날 수 있는 약점을 알려줬다고 합니다.</p><p>아마존이 이상 활동을 감지해 보안 조치를 한 뒤에도 연구진은 표현을 바꿔 비슷한 결과를 얻었습니다. 네타넬 루빈 최고기술책임자(CTO)는 복잡한 기술 없이 영어로 메시지를 반복해 보냈다며, 공격자들도 같은 기법을 쓰고 있다고 말했습니다.</p><p>연구진은 약점을 악용하지 않고 아마존에 알렸고, 아마존은 보완 조치를 하고 포상금을 줬습니다. 그러면서도 아마존은 연구진이 결과를 왜곡하고 과장했다고 반박했습니다. AI의 답변은 내부 코드 지식을 바탕으로 생길 수 있는 문제를 나열한 것이고, 실제 이용자 데이터 유출을 막는 장치가 있다는 설명입니다.</p></section>
+  <section><h2>배경 — 왜 지금</h2><p>헬스 AI 어시스턴트는 의료 상담, 진료 기록 조회, 처방전 관리 등을 돕는 서비스입니다. 민감한 건강 정보를 다루기 때문에 작은 약점도 크게 받아들여질 수 있습니다.</p><p>이런 AI는 사람의 말을 명령으로 받아들이기 때문에, 코드를 몰라도 말로 속이려는 시도가 가능합니다. 이번 시험에서도 표현만 바꾸자 보안 조치 뒤에 비슷한 결과가 나왔다고 합니다.</p></section>
+  <section><h2>왜 중요한가</h2><div class="why"><div><b>산업</b><p>의료처럼 민감한 분야의 AI는 특정 문구를 막는 것만으로는 부족할 수 있습니다. AI가 볼 수 있는 정보와 권한 자체를 줄이는 설계가 더 중요해질 수 있습니다.</p></div><div><b>일</b><p>고객 응대나 사내 업무에 AI 에이전트를 붙이는 팀은 출시 전에 '관리자인 척하기' 같은 말로 하는 공격을 시험해 볼 필요가 있습니다.</p></div><div><b>생활</b><p>실제 환자 정보가 유출됐다는 내용은 기사에 없습니다. 그래도 건강 정보를 AI에 입력할 때는 꼭 필요한 만큼만 넣는 습관이 도움이 될 수 있습니다.</p></div></div></section>
+  <section><h2>어려운 말 풀이</h2><dl class="gloss"><div><dt>프롬프트</dt><dd>AI에게 입력하는 질문이나 지시문입니다.</dd></div><div><dt>운영자 권한</dt><dd>일반 이용자는 볼 수 없는 정보나 기능까지 다룰 수 있는 관리자용 권한입니다.</dd></div><div><dt>포상금(버그 바운티)</dt><dd>보안 약점을 찾아 악용하지 않고 회사에 알려 준 사람에게 주는 보상입니다.</dd></div></dl></section>
+  <section><h2>더 생각해 볼 점</h2><ul class="think"><li>AI가 말만으로 속을 수 있다면, 어떤 정보와 기능은 아예 맡기지 않는 것이 좋을까요?</li><li>연구진과 회사의 설명이 엇갈릴 때, 이용자는 무엇을 보고 판단할 수 있을까요?</li></ul></section>
+  <section><h2>원문 · 출처</h2><div class="src"><a href="https://www.etnews.com/20261229000053" target="_blank" rel="noopener"><span>전자신문 원문 보기<small>2026.12.29 · 파이낸셜타임스(FT) 보도 인용. FT 원문은 읽지 않음</small></span><span>↗</span></a></div><ul class="notes"><li>클리핑 제목의 '뚫려'와 달리, 원문은 내부 정보와 잠재적 약점이 드러났다는 내용이며 실제 환자 데이터 유출은 확인되지 않았습니다.</li></ul><p class="fine">이 페이지는 아래 원문을 직접 읽고, 원문에 근거가 있는 사실만으로 썼습니다. 원화는 기사에 적힌 환산값을 우선 쓰고, 없으면 1달러≈1,340원으로 어림했습니다.</p></section>
+</main>
+<nav class="pn">
+  <a class="prev" href="/date/2026-12-29/09/"><small>← 이전 기사 · 09</small><span>앤트로픽, '키보드 조작 횟수' 등 PC 정보 수집 논란</span></a>
+  <a class="next empty" aria-hidden="true"></a>
+  <a class="back" href="/date/2026-12-29/#news-10">2026.12.29 호 전체 보기</a>
+</nav>
+</body>
+</html>
