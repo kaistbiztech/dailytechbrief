@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-30",
+  "volumeNumber": 57,
+  "publishedAt": "2026-12-30T06:30:00+09:00",
+  "dayOfWeek": "수",
+  "coverage": {
+    "from": "2026-12-29",
+    "to": "2026-12-30",
+    "label": "12월 29~30일 (지난 24시간)"
+  },
+  "newsItems": [
+    {
+      "order": 1,
+      "title": "엔비디아, 올해 스타트업 139곳에 투자…OpenAI 라운드에 300억달러",
+      "summary": "피치북 기준 2026년 투자 참여 139건으로 2025년 67건의 두 배 넘고, 3월 OpenAI 1220억달러 라운드에 300억달러를 넣음. 주가는 10월 고점 대비 약 40% 내려왔지만 시총은 3조4000억달러 수준. AI 생태계 자금줄이 엔비디아로 모이는 구조.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "2027년 AI는 쓰기는 싸지고, 짓기는 비싸진다",
+      "summary": "여름 이후 토큰 사용량은 89% 늘었지만 토큰 지출은 제자리. 시오리벤처스의 토머스 툰구즈는 2027년 GPU 임대료가 두 배가 될 것으로 전망함. 서비스 단가는 내리고 인프라 비용은 오르는 이중 흐름.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "구글 제미나이 4 코드 해커에 탈취",
+      "summary": "12월 24~25일 직원 인증정보 취약점을 악용한 공격자가 클라우드 테스트 환경에서 '제미나이 4 하이드로젠·카본' 코드 사본을 가져감. 구글은 모델 변조나 고객·학습 데이터 접근 흔적은 없다고 밝혔고 수사기관과 추적 중. 가중치 유출 여부는 공개되지 않음.",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "앤트로픽, 클로드 데스크톱 앱 기기정보 수집 논란에 시험 중단",
+      "summary": "12월 15~27일 일부 계정(10% 미만)에서 기기 식별번호·하드웨어 사양·VPN 사용 여부 등을 수집. 대화 내용은 읽지 않았다지만 \"필요 범위를 넘는 코드\"였다고 인정하고 데이터 삭제 중. AI 앱이 업데이트로 어떤 정보를 가져가는지 점검할 필요.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218953"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "미 하원, 2월 9일 AI 청문회…올트먼·아모데이·피차이·저커버그·머스크 증언 합의",
+      "summary": "하원 에너지·상무위 차기 위원장 프랭크 팰론(민주)이 발표함. 버니 샌더스 상원의원도 같은 날 AI 업계 CEO 6명에게 공개 증언을 요청하는 서한을 보냄. AI 안전 규제 논의가 의회 무대로 올라옴.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "앤트로픽·오픈AI가 짚은 암호 약점에 은행들 교체 서두름",
+      "summary": "12월 5일 두 회사가 인터넷 암호의 일부에서 수학적 약점을 발견했다고 밝힘. BCG는 전환 비용을 질서 있게 하면 약 120억달러, 서두르면 약 250억달러로 추정. 유럽 은행 85곳 중 이전 계획을 실행 중인 곳은 8%라 준비 격차가 큼.",
+      "sources": [
+        {
+          "name": "pymnts.com",
+          "url": "https://pymnts.com/news/artificial-intelligence/2026/anthropic-and-openai-put-banks-on-the-encryption-clock"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "카카오, 카톡 안 AI 에이전트 '하츠' 비공개 베타 시작",
+      "summary": "29일부터 순차 시작. 채팅 요약·답장·일정 관리·카카오페이 송금을 자연어로 처리하고, 메시지 발송과 송금은 사용자 확인을 거침. 자체 모델 '카나나-오' 기반. 메신저가 AI 비서의 자리가 되는 흐름.",
+      "sources": [
+        {
+          "name": "디지털데일리",
+          "url": "https://www.ddaily.co.kr/page/view/2026122918213511065"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "신한은행, 앱 화면을 AI가 짠다…사람은 검수",
+      "summary": "2027년 1월 'AI 퍼블리싱 자동화' 착수 예정. AI 에이전트가 피그마 시안을 리액트 코드로 바꾸고 사람이 검수함. 자체 제작 AI 에이전트는 상반기 80개에서 연말 160개 이상이 목표. 금융권 개발 업무가 에이전트 중심으로 재편되는 중.",
+      "sources": [
+        {
+          "name": "전자신문",
+          "url": "https://www.etnews.com/20261229000333"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "국내 팹리스 3사, GPU·NPU 통합 칩 'GPNPU' 첫 시연",
+      "summary": "하이퍼비주얼에이아이·실리콘아츠·네오와인이 FPGA 보드에서 시연. 자체 측정으로 칩 밖 메모리 데이터 이동 99.6% 감소, 효율 평균 33배 향상. 양산 칩 목표는 64TOPS, 5~7W로 아직 시연 단계.",
+      "sources": [
+        {
+          "name": "지디넷코리아",
+          "url": "https://www.zdnet.co.kr/view/?no=20261229211049"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "title": "'모두의 AI' 3곳 중 2곳, 검찰 사칭 문자 써줘",
+      "summary": "디지털데일리가 29일 직접 시험한 결과 KT '이음큐브'와 카카오 '톡톡박사'가 검찰 사칭 문자를 완성함. 12월 15일 출시된 서비스인데 국회입법조사처는 출시 전 평가 사례가 없었다고 지적. 국민 AI의 안전장치 점검이 과제.",
+      "sources": [
+        {
+          "name": "디지털데일리",
+          "url": "https://www.ddaily.co.kr/page/view/2026122916052927549"
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "type": "hq-ai-news-clipping",
+    "clip": "HQ/clips/2026-12-30.txt"
+  },
+  "theme": "보안",
+  "intro": "오늘 키워드는 '보안'. 구글 제미나이 코드 탈취부터 앤트로픽 정보 수집 논란, 은행 암호 교체까지 AI를 둘러싼 신뢰 문제가 한꺼번에 불거짐",
+  "outro": "정리하면, 구글 코드 탈취(3), 앤트로픽 정보 수집(4), 은행 암호 교체(6), 모두의 AI 안전 허점(10) 모두 AI 시대 '신뢰' 이야기. 한편 비용은 사용 쪽은 내리고 인프라 쪽은 오르는 중(1, 2). 그리고 AI 앱·확장은 업데이트 때마다 어떤 권한과 정보를 요구하는지 확인하는 습관 권장(4, 7)."
+}
