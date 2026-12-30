@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>앤트로픽도 해킹 표적, 구글과 비슷한 시기 침입 차단 — 데일리 테크 브리프 2026.12.31</title>
+<meta name="description" content="앤트로픽도 구글과 비슷한 시기에 해킹 시도를 받았지만 막아 냈다고 로이터가 보도했습니다.">
+<link rel="canonical" href="https://technews.growseoul.com/date/2026-12-31/10/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="앤트로픽도 해킹 표적, 구글과 비슷한 시기 침입 차단">
+<meta property="og:description" content="앤트로픽도 구글과 비슷한 시기에 해킹 시도를 받았지만 막아 냈다고 로이터가 보도했습니다.">
+<meta property="og:image" content="https://technews.growseoul.com/date/2026-12-31/og.png">
+<meta property="og:url" content="https://technews.growseoul.com/date/2026-12-31/10/">
+<meta property="og:site_name" content="KAIST 경영대학 테크 네트워크 · 데일리 테크 브리프">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="앤트로픽도 해킹 표적, 구글과 비슷한 시기 침입 차단">
+<meta name="twitter:description" content="앤트로픽도 구글과 비슷한 시기에 해킹 시도를 받았지만 막아 냈다고 로이터가 보도했습니다.">
+<meta name="twitter:image" content="https://technews.growseoul.com/date/2026-12-31/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.min.css">
+<style>
+:root{--bg:#fff;--bg-tint:#f3f1ec;--ink:#0a0a14;--ink-soft:#2d2d3a;--ink-mute:#777783;--rule:#e6e6ea;--rule-soft:#f2f2f5;--kaist-blue:#1f4899;--kaist-blue-deep:#15326b}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--bg);color:var(--ink);font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.brand{border-bottom:1px solid var(--rule);padding:18px 0}
+.brand a{display:flex;align-items:center;justify-content:center;gap:12px}
+.brand img{height:48px;width:auto}
+.brand span{font-size:18px;font-weight:700;letter-spacing:-.015em}
+.mast{background:var(--kaist-blue);color:#fff;padding:16px 0}
+.mast-inner{max-width:760px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;font-weight:600}
+.mast-inner a{opacity:.92}.mast-inner a:hover{opacity:1;text-decoration:underline}
+.mast-inner b{font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-.01em}
+main{max-width:760px;margin:0 auto;padding:36px 24px 24px}
+.num-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.num{font-family:'Inter',sans-serif;font-weight:800;font-size:40px;line-height:1;color:var(--kaist-blue);letter-spacing:-.03em}
+.badge{font-size:12px;font-weight:700;padding:3px 8px;border-radius:3px;border:1px solid var(--rule);color:var(--ink-mute)}
+.badge.ok{border-color:#cfe0d4;color:#2f6b43;background:#f1f8f3}
+.badge.clip{border-color:#f0d9b5;color:#8a5a12;background:#fdf6ea}
+h1{font-size:clamp(24px,4.6vw,32px);line-height:1.3;letter-spacing:-.02em;font-weight:800;margin-bottom:22px}
+.oneline{background:var(--bg-tint);border-left:4px solid var(--kaist-blue);padding:16px 18px;font-size:18px;line-height:1.65;font-weight:600;color:var(--ink);margin-bottom:8px;border-radius:0 4px 4px 0}
+section{margin-top:34px}
+h2{font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--kaist-blue);border-top:3px solid var(--ink);padding-top:12px;margin-bottom:14px}
+section p{font-size:17px;line-height:1.8;color:var(--ink-soft);margin-bottom:12px}
+.why{display:grid;gap:10px}
+.why div{border:1px solid var(--rule);border-radius:4px;padding:14px 16px}
+.why b{display:inline-block;font-size:13px;font-weight:800;color:#fff;background:var(--kaist-blue);border-radius:3px;padding:2px 8px;margin-bottom:6px}
+.why p{margin:0;font-size:16px}
+.gloss{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gloss div{background:var(--rule-soft);border-radius:4px;padding:14px 16px}
+.gloss dt{font-weight:800;font-size:16px;margin-bottom:4px}
+.gloss dd{font-size:15px;line-height:1.65;color:var(--ink-soft)}
+ul.think{list-style:none}
+ul.think li{position:relative;padding:10px 0 10px 26px;border-bottom:1px solid var(--rule);color:var(--ink-soft);line-height:1.7}
+ul.think li::before{content:"?";position:absolute;left:0;top:10px;font-family:'Inter',sans-serif;font-weight:800;color:var(--kaist-blue)}
+.src{display:flex;flex-direction:column;gap:8px}
+.src a{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--kaist-blue);border-radius:4px;padding:12px 14px;color:var(--kaist-blue);font-weight:700;transition:all .15s}
+.src a:hover{background:var(--kaist-blue);color:#fff}
+.src small{display:block;font-weight:500;font-size:13px;opacity:.8;margin-top:2px}
+.notes{margin-top:14px;font-size:14px;color:var(--ink-mute);line-height:1.7}
+.notes li{margin-left:18px}
+.fine{margin-top:18px;font-size:13px;color:var(--ink-mute)}
+nav.pn{max-width:760px;margin:24px auto 0;padding:0 24px 56px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+nav.pn a{border:1px solid var(--rule);border-radius:4px;padding:14px 16px;transition:all .15s;min-height:84px}
+nav.pn a:hover{border-color:var(--kaist-blue);background:var(--rule-soft)}
+nav.pn small{display:block;font-size:12px;font-weight:700;color:var(--kaist-blue);margin-bottom:4px}
+nav.pn span{font-size:15px;font-weight:600;line-height:1.4}
+nav.pn .next{text-align:right}
+nav.pn .back{grid-column:1/-1;text-align:center;background:var(--kaist-blue);color:#fff;border-color:var(--kaist-blue);min-height:0;font-weight:700}
+nav.pn .back:hover{background:var(--kaist-blue-deep);color:#fff}
+nav.pn .empty{visibility:hidden}
+@media (max-width:640px){
+  html,body{font-size:16px}
+  .brand img{height:38px}.brand span{font-size:15px}
+  main{padding:26px 18px 16px}
+  .num{font-size:32px}
+  .oneline{font-size:16.5px}
+  section p{font-size:16px}
+  .gloss{grid-template-columns:1fr}
+  nav.pn{padding:0 18px 40px}
+  nav.pn a{min-height:0}
+  nav.pn .empty{display:none}
+  nav.pn{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="brand"><a href="/"><img src="/KCB_Logo.png" alt="KAIST College of Business"><span>KAIST 경영대학 테크 네트워크</span></a></header>
+<div class="mast"><div class="mast-inner">
+  <a href="/date/2026-12-31/">← 데일리 테크 브리프 2026.12.31 목요일</a>
+  <b>10 / 10</b>
+</div></div>
+<main>
+  <div class="num-row"><div class="num">10</div><span class="badge ok">원문 확인 후 작성</span></div>
+  <h1>앤트로픽도 해킹 표적, 구글과 비슷한 시기 침입 차단</h1>
+  <p class="oneline">앤트로픽도 구글과 비슷한 시기에 해킹 시도를 받았지만 막아 냈다고 로이터가 보도했습니다.</p>
+
+  <section><h2>무슨 일인가</h2><p>로이터는 30일(현지시간) 소식통을 인용해, 앤트로픽이 구글을 겨냥한 공격과 비슷한 침입 시도를 탐지해 차단했다고 보도했습니다. 소스 코드, AI 모델과 가중치, 고객·직원 데이터에서 피해는 발견되지 않았습니다.</p><p>구체적인 공격 시점과 수법은 공개되지 않았습니다. 두 회사를 공격한 쪽이 같은 인물이나 조직인지도 확인되지 않았습니다. 오픈AI, 메타, 스페이스X 등은 비슷한 공격을 받았는지 묻는 말에 바로 답하지 않았습니다.</p></section>
+  <section><h2>배경 — 왜 지금</h2><p>구글은 하루 앞서 12월 24~25일 테스트 환경이 뚫려 제미나이 모델 2종의 코드가 복사됐다고 발표했습니다. 프랑스 미스트랄 AI도 27일 일부 서비스의 테스트 환경에서 보안 사고가 있었다고 밝혔습니다. 블리핑컴퓨터에 따르면 실제 침입은 11월 초에 있었고, 일부 고객이 코딩 도구에 저장한 소스 코드와 파일이 노출됐을 가능성이 있습니다.</p><p>로이터는 지난달 주요 AI·반도체 기업들이 기술 탈취에 대응해 정보기관 출신 인력을 영입하고 보안 투자를 늘리고 있다고 전했습니다.</p></section>
+  <section><h2>왜 중요한가</h2><div class="why"><div><b>산업</b><p>여러 AI 기업의 보안 사고와 침입 시도가 짧은 기간에 잇달아 알려졌습니다. 보안 투자와 기업 간 위협 정보 공유가 더 중요해질 수 있습니다.</p></div><div><b>일</b><p>AI 코딩 도구에 회사의 소스 코드나 파일을 올려 두었다면 무엇이 저장돼 있는지 확인해 볼 만합니다. 직원 계정의 인증 정보 관리도 함께 점검하는 것이 좋습니다.</p></div><div><b>생활</b><p>AI 서비스에 올린 자료도 사고가 나면 노출될 수 있습니다. 민감한 내용은 되도록 올리지 않고, 계정에는 2단계 인증을 켜 두는 것이 도움이 됩니다.</p></div></div></section>
+  <section><h2>어려운 말 풀이</h2><dl class="gloss"><div><dt>가중치</dt><dd>AI가 학습으로 얻은 수많은 숫자 값으로, 모델의 능력이 담긴 핵심 자산입니다.</dd></div><div><dt>소스 코드</dt><dd>프로그램을 이루는, 사람이 읽고 쓸 수 있는 명령문입니다.</dd></div><div><dt>2단계 인증</dt><dd>비밀번호에 더해 휴대전화 확인 등을 한 번 더 거치는 로그인 방식입니다.</dd></div></dl></section>
+  <section><h2>더 생각해 볼 점</h2><ul class="think"><li>침입을 막아 낸 회사도 그 사실을 공개해야 할까요?</li><li>경쟁하는 AI 기업들이 공격 정보를 서로 나누려면 무엇이 필요할까요?</li></ul></section>
+  <section><h2>원문 · 출처</h2><div class="src"><a href="https://www.aitimes.com/news/articleView.html?idxno=219037" target="_blank" rel="noopener"><span>AI타임스 원문 보기<small>2026.12.31 · 로이터·구글 블로그·블리핑컴퓨터 인용</small></span><span>↗</span></a></div><ul class="notes"><li>앤트로픽의 공식 발표가 아니라 로이터가 소식통을 인용한 보도입니다.</li><li>이 분석은 기사 당사자인 앤트로픽의 AI 모델 클로드가 작성했습니다.</li></ul><p class="fine">이 페이지는 아래 원문을 직접 읽고, 원문에 근거가 있는 사실만으로 썼습니다. 원화는 기사에 적힌 환산값을 우선 쓰고, 없으면 1달러≈1,340원으로 어림했습니다.</p></section>
+</main>
+<nav class="pn">
+  <a class="prev" href="/date/2026-12-31/09/"><small>← 이전 기사 · 09</small><span>구글, 해킹으로 제미나이 2종 코드 유출</span></a>
+  <a class="next empty" aria-hidden="true"></a>
+  <a class="back" href="/date/2026-12-31/#news-10">2026.12.31 호 전체 보기</a>
+</nav>
+</body>
+</html>
