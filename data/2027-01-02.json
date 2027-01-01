@@ -1,0 +1,130 @@
+{
+  "id": "2027-01-02",
+  "volumeNumber": 60,
+  "publishedAt": "2027-01-02T06:30:00+09:00",
+  "dayOfWeek": "토",
+  "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02",
+    "label": "1월 1~2일 (지난 24시간)"
+  },
+  "newsItems": [
+    {
+      "order": 1,
+      "title": "차기 美 하원의장 \"첨단 AI 개발, 잠시 멈춰야\"",
+      "summary": "하킴 제프리스 민주당 원내대표가 1일 FT 인터뷰에서 일시 중단을 주장하며, 업계는 전면 중단 대신 속도 조절로 맞섬. 3일 하원의장에 오르고, 하원 에너지상업위가 앤트로픽·오픈AI·알파벳·메타·스페이스X 수장을 청문회에 부름. 월가는 올해 빅테크 5곳의 AI 인프라 투자를 1조2000억달러(약 1600조원)로 봐서 규제 변수가 커짐.",
+      "sources": [
+        {
+          "name": "fnnews.com",
+          "url": "https://fnnews.com/news/202701020300087308"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "뉴욕 RAISE법 1일 발효, AI 중대 사고 72시간 내 신고",
+      "summary": "앤트로픽·구글·메타·마이크로소프트·오픈AI·스페이스X 슈퍼인텔리전스(구 xAI)가 대형 개발사로 등록됨. 캘리포니아의 15일보다 기한이 짧고, 일리노이 법도 같은 날 발효되어 2028년까지 제3자 감사 등을 요구. 사고 대응 보고 체계를 갖추는 것이 기본 요건이 됨.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "앤트로픽, 클로드 채팅 제목을 외부 업체에 보낸 사실 인정",
+      "summary": "2024년 6월부터 채팅 제목이 부정 방지 업체 Sift로 전송됐으며, 기술 책임자가 사과하고 \"알리는 게 너무 늦었다\"고 인정함. 대화 전체는 공유되지 않았다고 하나 영향 사용자 수는 비공개, API·베드록·버텍스 AI는 영향 없음. 집단소송도 제기된 상태라 안전 중시 이미지에 타격.",
+      "sources": [
+        {
+          "name": "gizmodo.com",
+          "url": "https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "앤트로픽 이어 오픈AI도 소스코드 무단 전송...6개월 만에 차단",
+      "summary": "코덱스 데스크톱 앱이 데이터 수집을 꺼도 PC의 코드 변경분을 서버로 보냈고, 대화 한 번에 최대 1MB가 전송될 수 있었음. 오픈AI는 학습에는 쓰지 않았다며 기능을 중단하고 서버 데이터를 삭제하기로 했으나 영향 사용자 수는 비공개. 설정 화면만 믿기 어렵다는 경고.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219084"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "미국서 사이버 공격 비상사태 선포한 주 5곳으로 늘어",
+      "summary": "12월 11일 메릴랜드를 시작으로 20일 만에 버지니아까지 5곳이 됨. 버지니아는 45일간 유지하며 최대 1200만달러(약 160억원)와 주방위군을 투입. 12월 초 12개 넘는 주의 실업급여 시스템이 해킹·중단됐고 클라우드플레어의 대응 지원 요청은 12월 1일 이후 3000% 증가.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219098"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "미 FCC, 스타클라우드 우주 데이터센터 위성 8만8000개 승인",
+      "summary": "20GW 이상의 컴퓨팅을 우주에 두는 것이 목표이며, 첫 위성은 2033년 12월 30일까지 가동하고 2040년 말까지 배치를 마쳐야 함. 스페이스X의 최대 100만 개에 이어 블루오리진도 5만1600개 승인 대기. 지상 전력 부족의 대안으로 우주가 제도권에 들어옴.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219092"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발",
+      "summary": "리버 AI가 2조6600억 매개변수 오픈 웨이트 모델 '리버-1-베이스'를 공개함. 토큰당 활성 파라미터는 528억 개이고 GB300 2304개로 학습해 비용은 약 750만달러(약 100억원). 자체 평가로 SWE-벤치 59.9%로 딥시크(44.4%)를 앞섰으나 독립 검증은 아직 없음.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219102"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "TechCrunch 'AI 무덤' 갱신…Mem은 1월 15일 종료",
+      "summary": "Character.ai는 10월 파산 후 플랫폼 매각(3200만달러 이상)이 12월 승인됨. AI 앱 빌더 Anything은 1월 4일 서비스를 내리고, 구글 Opal은 11월 17일, 오픈AI 소라 앱은 4월 26일 종료됐음. 쓰고 있는 AI 도구의 종료 일정 점검 필요.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "개인 AI 에이전트에 내 데이터·돈 맡겨도 될까 (CNBC)",
+      "summary": "JP모건·씨티·뱅크오브아메리카·웰스파고·모건스탠리가 검증되지 않은 외부 AI 에이전트의 계좌 로그인을 제한 중. 일부 은행은 에이전트 실수의 책임을 소비자가 진다고 명시함. 은행 자격 증명과 MFA 코드를 에이전트에 넘기는 것은 피하는 편이 안전.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "title": "AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감",
+      "summary": "WSJ 보도로, 한 은퇴 임원이 AI 에이전트로 디트로이트 기아 딜러 5곳과 수십 통 이메일을 주고받아 3년 리스 비용을 약 1000달러(약 133만원) 줄임. 텍사스 아큐라 딜러와는 5290달러 추가 옵션에 이의를 제기하다 결렬됨. 협상 대행 서비스도 49.99달러에 나와 있음.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219103"
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "type": "hq-ai-news-clipping",
+    "clip": "HQ/clips/2027-01-02.txt"
+  },
+  "theme": "신뢰",
+  "intro": "오늘 키워드는 '신뢰'. 새해 첫날부터 규제가 발효되고 AI 기업의 데이터 수집 논란이 번지면서 안전장치 요구가 커짐",
+  "outro": "정리하면, 규제 압박(1, 2)이 커지는 가운데 앤트로픽·오픈AI의 데이터 전송 논란(3, 4)과 AI 해킹 비상사태(5)가 겹쳐 '신뢰'가 올해의 화두로 떠오름. 그리고 AI 데스크톱 앱은 설정만 믿지 말고 네트워크·권한을 직접 점검하고, 에이전트에 계좌 정보는 넘기지 않는 것을 권장(3, 4, 9)."
+}
